@@ -1,0 +1,968 @@
+[
+  {
+    "id": "EVAL-IMG-001",
+    "observation": "Getting intermittent power to my nav lights but the landing light is fine. Breaker hasn't popped. Wondering if there's a shared bus issue.",
+    "ground_truth_fault_code": "Bulb does not light up",
+    "ground_truth_figure": "Figure 5.4.14.1",
+    "manual_source": "SC10000AMM",
+    "section_system": "Electrical System (5.4.14)",
+    "page_reference": "5.4.14 p.93",
+    "rationale": "Intermittent nav light power maps to 'Bulb does not light up' in the lighting troubleshooting table. The electrical system schematic (Figure 5.4.14.1) is needed to trace the lighting bus power path and identify why nav lights are affected while landing light (main bus) is not.",
+    "image_dependency": "signal_path_tracing",
+    "image_dependency_description": "Figure shows the electrical bus architecture with main bus vs lighting bus separation. Needed to identify that nav lights are on the lighting bus while landing light is on main bus, explaining why one works and the other doesn't.",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Figure 5.4.14.1",
+      "page": 93,
+      "caption": "Electrical System Schematic",
+      "image_type": "schematic"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-002",
+    "observation": "Fuel pressure is dropping during turns to the left but not to the right. Both tanks show same level on the gauges.",
+    "ground_truth_fault_code": "Insufficient fuel flow",
+    "ground_truth_figure": "Figure 6.3.15.1",
+    "manual_source": "SC10000AMM",
+    "section_system": "Fuel System (6.3.15)",
+    "page_reference": "6.3.15 p.251",
+    "rationale": "Fuel pressure drop during left turns maps to 'Insufficient fuel flow' \u2014 the fuel system schematic shows tank pickup positions and line routing that explain unport during bank attitude.",
+    "image_dependency": "spatial_location",
+    "image_dependency_description": "Figure shows fuel system routing from both wing tanks through selector valve to carburetor. Needed to trace the fuel path during left-bank attitude and identify which pickup tube is affected.",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Figure 6.3.15.1",
+      "page": 251,
+      "caption": "Fuel System Schematic",
+      "image_type": "schematic"
+    },
+    "ambiguous_alternatives": [
+      "Insufficient fuel pressure",
+      "Fuel starvation after start up"
+    ]
+  },
+  {
+    "id": "EVAL-IMG-003",
+    "observation": "Fuel selector handle feels sloppy and won't stay in the 'both' position. Keeps drifting back toward left tank.",
+    "ground_truth_fault_code": "Leak in Fuel Line",
+    "ground_truth_figure": "Figure 6.3.15.6",
+    "manual_source": "SC10000AMM",
+    "section_system": "Fuel System (6.3.15)",
+    "page_reference": "6.3.15 p.258",
+    "rationale": "Fuel selector won't hold 'both' position maps to 'Leak in Fuel Line' in the fuel system troubleshooting \u2014 the selector detail figure shows the internal detent mechanism whose failure allows position drift.",
+    "image_dependency": "part_identification",
+    "image_dependency_description": "Figure shows fuel selector internal mechanism with detent positions, spring, and shaft alignment. Needed to identify the detent spring/ball that holds the selector in the 'both' position.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Figure 6.3.15.6",
+      "page": 258,
+      "caption": "Fuel Selector Detail",
+      "image_type": "schematic"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-004",
+    "observation": "After a hard landing, there's a noticeable inward bow on the left main gear leg. Need to know what the attachment points look like to assess if the fuselage frame is damaged.",
+    "ground_truth_fault_code": "Landing Gear Sags",
+    "ground_truth_figure": "Figure 6.3.7.1",
+    "manual_source": "SC10000AMM",
+    "section_system": "Landing Gear (6.3.7)",
+    "page_reference": "6.3.7 p.179",
+    "rationale": "Inward bow on main gear after hard landing maps to 'Landing Gear Sags' \u2014 the gear arrangement figure shows attachment points and load paths to assess structural damage.",
+    "image_dependency": "spatial_location",
+    "image_dependency_description": "Figure shows main landing gear attachment points to fuselage, gear leg geometry, and structural load paths. Needed to identify attachment fitting locations to inspect for fuselage frame damage after hard landing.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "figure_reference": {
+      "figure_label": "Figure 6.3.7.1",
+      "page": 179,
+      "caption": "Main Landing Gear Arrangement",
+      "image_type": "location_diagram"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-005",
+    "observation": "Tail wheel shimmying badly during taxi. The springs seem fine visually but something in the steering mechanism is worn.",
+    "ground_truth_fault_code": "Tail Wheel Shimmies",
+    "ground_truth_figure": "Figure 6.3.7.3",
+    "manual_source": "SC10000AMM",
+    "section_system": "Landing Gear (6.3.7)",
+    "page_reference": "6.3.7 p.184",
+    "rationale": "Tail wheel shimmy maps directly to 'Tail Wheel Shimmies'. The tail wheel assembly figure shows steering mechanism wear points beyond the visible springs.",
+    "image_dependency": "part_identification",
+    "image_dependency_description": "Figure shows exploded view of tail wheel assembly with steering arms, pivot bearings, centering cam, and attachment hardware. Needed to identify wear-prone components beyond the springs (pivot bearings, steering arm bushings).",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Figure 6.3.7.3",
+      "page": 184,
+      "caption": "Standard Tail Wheel Assembly",
+      "image_type": "exploded_view"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-006",
+    "observation": "Engine running rough at idle, sounds like one cylinder is missing. Pulled the plug wire on #2 cylinder and no change in RPM.",
+    "ground_truth_fault_code": "Engine runs irregularly or misfires",
+    "ground_truth_figure": "Figure 6.3.18.1",
+    "manual_source": "SC10000AMM",
+    "section_system": "Ignition (6.3.18)",
+    "page_reference": "6.3.18 p.281",
+    "rationale": "Single cylinder misfire at idle maps to 'Engine runs irregularly or misfires'. The firing order figure confirms cylinder numbering for correct plug wire identification.",
+    "image_dependency": "spatial_location",
+    "image_dependency_description": "Figure shows engine cylinder numbering convention (1-2-3-4) as seen from above with firing order. Needed to confirm the technician pulled the correct physical cylinder's wire when referencing #2.",
+    "difficulty_tier": "easy",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Figure 6.3.18.1",
+      "page": 281,
+      "caption": "Engine Firing Order (Seen from above)",
+      "image_type": "procedure_illustration"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-007",
+    "observation": "Reinstalling the left wing after annual. Can't remember the correct order for the attachment bolts \u2014 there are four holes and I need to know which goes in first.",
+    "ground_truth_fault_code": "Improper aileron travel",
+    "ground_truth_figure": "Figure 6.3.4.1",
+    "manual_source": "SC10000AMM",
+    "section_system": "Wings (6.3.4)",
+    "page_reference": "6.3.4 p.140",
+    "rationale": "Wing bolt installation sequence during reinstallation is associated with 'Improper aileron travel' \u2014 incorrect bolt order can affect wing alignment and control surface geometry.",
+    "image_dependency": "assembly_sequence",
+    "image_dependency_description": "Figure shows wing-to-fuselage attachment points with numbered bolt positions indicating the correct installation order. Needed to determine which bolt goes in first.",
+    "difficulty_tier": "easy",
+    "observation_type": "part_replacement",
+    "figure_reference": {
+      "figure_label": "Figure 6.3.4.1",
+      "page": 140,
+      "caption": "Wing Installation",
+      "image_type": "exploded_view"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-008",
+    "observation": "After re-rigging the wings, the aircraft wants to roll left in straight-and-level. Need to verify washout angle measurement points.",
+    "ground_truth_fault_code": "Improper aileron travel",
+    "ground_truth_figure": "Figure 6.3.4.2",
+    "manual_source": "SC10000AMM",
+    "section_system": "Wings (6.3.4)",
+    "page_reference": "6.3.4 p.145",
+    "rationale": "Roll tendency after re-rigging maps to 'Improper aileron travel' \u2014 washout measurement error causes asymmetric lift distribution affecting aileron trim.",
+    "image_dependency": "measurement_verification",
+    "image_dependency_description": "Figure shows measurement point locations for dihedral angle and washout, including reference datums and angular tolerances. Needed to verify the correct measurement positions on the wing trailing edge.",
+    "difficulty_tier": "medium",
+    "observation_type": "operational_anomaly",
+    "figure_reference": {
+      "figure_label": "Figure 6.3.4.2",
+      "page": 145,
+      "caption": "Dihedral Angle and Washout",
+      "image_type": "dimensional_drawing"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-009",
+    "observation": "Left flap doesn't seem to deploy as far as the right one. Where exactly do I put the protractor to check the deflection angle?",
+    "ground_truth_fault_code": "Flaps do not move in unison",
+    "ground_truth_figure": "Figure 6.3.6.7",
+    "manual_source": "SC10000AMM",
+    "section_system": "Flight Controls (6.3.6)",
+    "page_reference": "6.3.6 p.171",
+    "rationale": "Asymmetric flap deployment maps to 'Flaps do not move in unison'. The flap angle measurement figure shows correct protractor placement to verify deflection equality.",
+    "image_dependency": "measurement_verification",
+    "image_dependency_description": "Figure shows protractor placement position on flap trailing edge relative to wing chord line, with measurement reference points. Needed to correctly position measurement tool for deflection check.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "figure_reference": {
+      "figure_label": "Figure 6.3.6.7",
+      "page": 171,
+      "caption": "Flap Angle Measurement",
+      "image_type": "dimensional_drawing"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-010",
+    "observation": "Trim is heavy nose-up and won't hold position in cruise. The trim wheel moves freely but doesn't seem to be doing much.",
+    "ground_truth_fault_code": "Stabilizer does not move up or down when actuating the trim switch",
+    "ground_truth_figure": "Figure 6.3.6.1",
+    "manual_source": "SC10000AMM",
+    "section_system": "Flight Controls (6.3.6)",
+    "page_reference": "6.3.6 p.165",
+    "rationale": "Trim wheel spins freely with no effect maps to 'Stabilizer does not move up or down when actuating the trim switch'. The trim rigging figure shows the cable/linkage path to identify disconnection points.",
+    "image_dependency": "connection_identification",
+    "image_dependency_description": "Figure shows trim cable routing from cockpit wheel through pulleys and fairleads to the horizontal stabilizer actuator. Needed to trace the mechanical path and identify where disconnection or slippage could occur.",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Figure 6.3.6.1",
+      "page": 165,
+      "caption": "Horizontal Stabilizer Trim Rigging",
+      "image_type": "system_diagram"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-011",
+    "observation": "Oil temp running high on hot days. Want to check the oil cooler lines for restrictions. Which fittings connect to the cooler?",
+    "ground_truth_fault_code": "High oil temperature",
+    "ground_truth_figure": "Figure 6.3.10.3",
+    "manual_source": "SC10000AMM",
+    "section_system": "Engine Oil (6.3.10)",
+    "page_reference": "6.3.10 p.216",
+    "rationale": "Oil temp running high maps directly to 'High oil temperature'. The oil cooler installation figure shows inlet/outlet fittings to check for flow restrictions.",
+    "image_dependency": "connection_identification",
+    "image_dependency_description": "Figure shows oil cooler mounting with inlet and outlet fitting positions, line routing from engine oil system. Needed to identify which fittings are inlet vs outlet for checking flow restrictions.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "figure_reference": {
+      "figure_label": "Figure 6.3.10.3",
+      "page": 216,
+      "caption": "Oil Cooler Installation",
+      "image_type": "exploded_view"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-012",
+    "observation": "My GPS is getting power but the audio panel has gone dead. Both used to work fine. Avionics master is on.",
+    "ground_truth_fault_code": "No audio in Com",
+    "ground_truth_figure": "Figure 5.4.14.2",
+    "manual_source": "SC10000AMM",
+    "section_system": "Electrical System (5.4.14)",
+    "page_reference": "5.4.14 p.94",
+    "rationale": "Audio panel dead while GPS works maps to 'No audio in Com'. The avionics schematic shows separate fused circuits to identify the audio panel's dedicated power path.",
+    "image_dependency": "signal_path_tracing",
+    "image_dependency_description": "Figure shows avionics power distribution from avionics bus to individual components (GPS, audio panel, transponder) with individual fuse/breaker protection. Needed to identify the separate fused circuit feeding the audio panel.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Figure 5.4.14.2",
+      "page": 94,
+      "caption": "Standard and VFR Avionics System Schematic w/ Intercom",
+      "image_type": "schematic"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-013",
+    "observation": "Rudder feels stiff going to the left but free going right. Just replaced the rudder cables last month.",
+    "ground_truth_fault_code": "Excessive resistance to movement of control sticks",
+    "ground_truth_figure": "Figure 6.3.5.2",
+    "manual_source": "SC10000AMM",
+    "section_system": "Empennage (6.3.5)",
+    "page_reference": "6.3.5 p.152",
+    "rationale": "Unidirectional rudder stiffness after cable replacement maps to 'Excessive resistance to movement of control sticks'. The rudder hinge figure shows cable routing that could cause binding in one direction.",
+    "image_dependency": "assembly_sequence",
+    "image_dependency_description": "Figure shows clevis pin installation at rudder hinges with cable attachment geometry. Needed to verify correct cable routing and identify where a newly installed cable could bind when deflecting in one direction.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Figure 6.3.5.2",
+      "page": 152,
+      "caption": "Installation of Clevis Pins at Rudder Hinges",
+      "image_type": "exploded_view"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-014",
+    "observation": "Found a small tear in the wing fabric near a rib. Need to know the correct layering order for a patch repair \u2014 fabric, reinforcement tape, and rivet orientation.",
+    "ground_truth_fault_code": "Improper aileron travel",
+    "ground_truth_figure": "Figure 6.4.1",
+    "manual_source": "SC10000AMM",
+    "section_system": "Fabric Covering (6.4)",
+    "page_reference": "6.4 p.309",
+    "rationale": "Wing fabric tear repair requirement is associated with 'Improper aileron travel' \u2014 damaged fabric near a rib affects control surface aerodynamics until properly patched per the figure's layer sequence.",
+    "image_dependency": "assembly_sequence",
+    "image_dependency_description": "Figure shows cross-section of fabric rivet installation with layers: (1) Rib, (2) Fabric, (3) Reinforcement Tape. Needed to determine correct layering sequence for patch repair.",
+    "difficulty_tier": "easy",
+    "observation_type": "part_replacement",
+    "figure_reference": {
+      "figure_label": "Figure 6.4.1",
+      "page": 309,
+      "caption": "Fabric Rivet Installation (1) Rib, (2) Fabric, (3) Reinforcement Tape",
+      "image_type": "inspection_diagram"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-015",
+    "observation": "Carb heat doesn't seem to be working \u2014 no RPM drop when I pull the handle. Cable moves at the cockpit end but not sure if the valve is actually opening.",
+    "ground_truth_fault_code": "Engine does not start",
+    "ground_truth_figure": "Figure 6.3.12.2",
+    "manual_source": "SC10000AMM",
+    "section_system": "Induction System (6.3.12)",
+    "page_reference": "6.3.12 p.240",
+    "rationale": "Carb heat cable moves but valve doesn't open, leading to potential 'Engine does not start' (carb icing prevents restart). The valve figure shows the cable-to-butterfly mechanical linkage.",
+    "image_dependency": "connection_identification",
+    "image_dependency_description": "Figure shows carburetor heat valve mechanism with cable attachment arm, butterfly valve, and linkage geometry. Needed to identify the connection point between cable and valve that could be disconnected or seized.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Figure 6.3.12.2",
+      "page": 240,
+      "caption": "Carburetor Heat Valve",
+      "image_type": "exploded_view"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-016",
+    "observation": "Engine cuts out momentarily during steep climbs. Fuel pressure is fine on the ground. Electric fuel pump is running.",
+    "ground_truth_fault_code": "Fuel starvation after start up",
+    "ground_truth_figure": "Fig.  28-1",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Fuel System (Ch 28)",
+    "page_reference": "28-4",
+    "rationale": "Engine cuts during steep climb maps to 'Fuel starvation after start up'. The fuel system scheme shows line routing and high points where vapor lock forms during climb attitude.",
+    "image_dependency": "signal_path_tracing",
+    "image_dependency_description": "Figure shows complete fuel system routing from wing tanks through pumps, filters, and lines to engine carburetor. Needed to identify high points in fuel lines where vapor lock could form during steep climb attitudes.",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Fig.  28-1",
+      "page": 344,
+      "caption": "Fuel System Scheme",
+      "image_type": "schematic"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-017",
+    "observation": "Left brake is spongy, right side is fine. Already bled both sides twice. Fluid level in reservoir looks good.",
+    "ground_truth_fault_code": "Unable to obtain sufficient hydraulic brake pressure, excessive toe pedal travel, or spongy pedal",
+    "ground_truth_figure": "Fig.  32-13",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Landing Gear \u2014 Brakes (Ch 32)",
+    "page_reference": "32-30",
+    "rationale": "Left brake spongy despite repeated bleeding maps directly to 'Unable to obtain sufficient hydraulic brake pressure, excessive toe pedal travel, or spongy pedal'. The brake scheme shows all fitting locations in the left circuit.",
+    "image_dependency": "connection_identification",
+    "image_dependency_description": "Figure shows hydraulic brake circuit layout with reservoir, master cylinders, line routing to left and right brake calipers, and all fittings. Needed to identify potential air ingress points specific to the left brake circuit.",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Fig.  32-13",
+      "page": 423,
+      "caption": "Brake System Scheme",
+      "image_type": "schematic"
+    },
+    "ambiguous_alternatives": [
+      "Brakes drag",
+      "Brakes inoperative"
+    ]
+  },
+  {
+    "id": "EVAL-IMG-018",
+    "observation": "Noticed some free play in the stick when moving it laterally. Up-down motion is tight. Want to check the aileron linkage connection points.",
+    "ground_truth_fault_code": "Lost motion in control sticks",
+    "ground_truth_figure": "Fig.  27-1",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Flight Controls (Ch 27)",
+    "page_reference": "27-8",
+    "rationale": "Lateral free play in control stick maps to 'Lost motion in control sticks'. The aileron control system figure shows all pivot/bearing points where wear introduces play.",
+    "image_dependency": "part_identification",
+    "image_dependency_description": "Figure shows complete aileron control linkage: control stick \u2192 torsion tube \u2192 push rods \u2192 bell cranks \u2192 aileron. Needed to identify all pivot/bearing points where wear could introduce lateral free play.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "figure_reference": {
+      "figure_label": "Fig.  27-1",
+      "page": 292,
+      "caption": "Aileron Control System",
+      "image_type": "system_diagram"
+    },
+    "ambiguous_alternatives": [
+      "Improper aileron travel",
+      "Control sticks are displaced when ailerons are in neutral"
+    ]
+  },
+  {
+    "id": "EVAL-IMG-019",
+    "observation": "Elevator feels heavy and requires more back-pressure than normal to flare for landing. Push rods look intact visually.",
+    "ground_truth_fault_code": "Excessive resistance to movement of control sticks",
+    "ground_truth_figure": "Fig.  27-10",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Flight Controls (Ch 27)",
+    "page_reference": "27-34",
+    "rationale": "Elevator requires excessive back-pressure maps to 'Excessive resistance to movement of control sticks'. The elevator control system figure shows push rod path and potential binding points.",
+    "image_dependency": "part_identification",
+    "image_dependency_description": "Figure shows elevator control system linkage path: stick \u2192 push rods \u2192 lever arms \u2192 elevator. Needed to identify intermediate pivot points, guides, and bell cranks where binding could occur despite push rods appearing intact.",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Fig.  27-10",
+      "page": 318,
+      "caption": "Elevator Control System",
+      "image_type": "system_diagram"
+    },
+    "ambiguous_alternatives": [
+      "Full elevator travel cannot be achieved",
+      "Lost motion in control sticks"
+    ]
+  },
+  {
+    "id": "EVAL-IMG-020",
+    "observation": "Rudder pedals return to center but there's a noticeable 'notch' or catch about halfway through right deflection.",
+    "ground_truth_fault_code": "Excessive resistance to movement of control sticks",
+    "ground_truth_figure": "Fig.  27-5",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Flight Controls (Ch 27)",
+    "page_reference": "27-20",
+    "rationale": "Rudder catches halfway through deflection maps to 'Excessive resistance to movement of control sticks'. The rudder control system figure shows cable routing through pulleys where a snag could occur.",
+    "image_dependency": "signal_path_tracing",
+    "image_dependency_description": "Figure shows rudder cable routing from pedals through fuselage pulleys and fairleads to rudder horn. Needed to identify all cable direction-change points (pulleys, guides) where a snag could create a positional catch.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Fig.  27-5",
+      "page": 304,
+      "caption": "Rudder Control System",
+      "image_type": "system_diagram"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-021",
+    "observation": "Aircraft seems to sit lower on the left side after landing. Both tires are properly inflated. Wondering if the left gear leg is cracked.",
+    "ground_truth_fault_code": "Landing Gear Sags",
+    "ground_truth_figure": "Fig.  32-1",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Landing Gear (Ch 32)",
+    "page_reference": "32-2",
+    "rationale": "Aircraft sits lower on left side maps to 'Landing Gear Sags'. The landing gear overview shows gear geometry and attachment points for crack inspection.",
+    "image_dependency": "spatial_location",
+    "image_dependency_description": "Figure shows complete landing gear arrangement with attachment points, gear leg geometry, and mounting hardware. Needed to identify where on the composite gear leg stress fractures typically occur and which attachment point could cause asymmetric aircraft height.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "figure_reference": {
+      "figure_label": "Fig.  32-1",
+      "page": 395,
+      "caption": "Landing Gear",
+      "image_type": "location_diagram"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-022",
+    "observation": "Need to replace left main gear leg. There are inner and outer attachment bolts \u2014 which ones come out first during removal?",
+    "ground_truth_fault_code": "Landing Gear Sags",
+    "ground_truth_figure": "Fig.  32-2",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Landing Gear (Ch 32)",
+    "page_reference": "32-4",
+    "rationale": "Main gear leg removal procedure relates to 'Landing Gear Sags' \u2014 the figure shows attachment bolt positions whose removal sequence matters for safe gear leg replacement.",
+    "image_dependency": "assembly_sequence",
+    "image_dependency_description": "Figure shows main landing gear with inner (4) and outer attachment fittings clearly labeled. Needed to identify which attachment bolts to remove first based on structural load distribution visible in the diagram.",
+    "difficulty_tier": "easy",
+    "observation_type": "part_replacement",
+    "figure_reference": {
+      "figure_label": "Fig.  32-2",
+      "page": 397,
+      "caption": "Main Landing Gear",
+      "image_type": "exploded_view"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-023",
+    "observation": "Nose wheel is cocked slightly to the left when the aircraft is at rest. The rubber shock rope looks stretched and uneven.",
+    "ground_truth_fault_code": "Shocks Bottom on Landing",
+    "ground_truth_figure": "Fig.  32-6",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Landing Gear (Ch 32)",
+    "page_reference": "32-14",
+    "rationale": "Nose wheel cocked with stretched rubber rope maps to 'Shocks Bottom on Landing' \u2014 deteriorated shock absorption rope causes both misalignment and bottoming.",
+    "image_dependency": "part_identification",
+    "image_dependency_description": "Figure shows nose landing gear leg (1) with carbon fork (2) and rubber shock rope routing around upper (4) and lower (3) supports. Needed to understand how asymmetric rope deterioration causes wheel cocking.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "figure_reference": {
+      "figure_label": "Fig.  32-6",
+      "page": 407,
+      "caption": "Nose Landing Gear",
+      "image_type": "exploded_view"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-024",
+    "observation": "Generator light came on in flight but avionics still seem to be working. How long can I fly on battery alone?",
+    "ground_truth_fault_code": "Low Voltage",
+    "ground_truth_figure": "Fig.  24-1",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Electrical Power (Ch 24)",
+    "page_reference": "24-4",
+    "rationale": "Generator light on in flight maps to 'Low Voltage'. The simplified schematic shows dual-wire system architecture to assess battery-only capability.",
+    "image_dependency": "signal_path_tracing",
+    "image_dependency_description": "Figure shows simplified electrical system with generator, battery, voltage regulator, and load distribution. Needed to identify which bus/circuits are battery-backed vs generator-dependent to assess remaining flight capability.",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Fig.  24-1",
+      "page": 247,
+      "caption": "Simplified Schematic Diagram",
+      "image_type": "schematic"
+    },
+    "ambiguous_alternatives": [
+      "High Voltage",
+      "No Operation"
+    ]
+  },
+  {
+    "id": "EVAL-IMG-025",
+    "observation": "Airspeed indicator reads zero on the ground but altimeter seems to work. Pitot tube looks clear visually.",
+    "ground_truth_fault_code": "Low or sluggish airspeed indication. Normal altimeter and vertical speed indication",
+    "ground_truth_figure": "Fig.  34-1",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Navigation (Ch 34)",
+    "page_reference": "34-6",
+    "rationale": "Zero airspeed with working altimeter maps directly to 'Low or sluggish airspeed indication. Normal altimeter and vertical speed indication'. The pitot-static figure confirms separate pitot vs static paths.",
+    "image_dependency": "signal_path_tracing",
+    "image_dependency_description": "Figure shows pitot-static system plumbing: pitot tube \u2192 ASI (ram air side), static ports \u2192 ASI (static side) + altimeter + VSI. Needed to confirm that pitot blockage explains zero ASI with working altimeter based on the system connections.",
+    "difficulty_tier": "easy",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Fig.  34-1",
+      "page": 460,
+      "caption": "Pitot-Static System (page 2 of 2)",
+      "image_type": "system_diagram"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-026",
+    "observation": "Lost both SkyView screens simultaneously but engine instruments on the backup are still working. No breakers popped.",
+    "ground_truth_fault_code": "No RPM indication",
+    "ground_truth_figure": "Fig.  34-8",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Navigation (Ch 34)",
+    "page_reference": "34-22",
+    "rationale": "Both SkyView screens lost simultaneously maps to 'No RPM indication' (EMS page on SkyView displays RPM). The system scheme shows shared power/data paths between displays.",
+    "image_dependency": "signal_path_tracing",
+    "image_dependency_description": "Figure shows Dynon SkyView system architecture: displays, ADAHRS, EMS modules, GPS, and their interconnections with USB/serial harness. Needed to identify the common power/data path shared by both displays but not the backup instruments.",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Fig.  34-8",
+      "page": 476,
+      "caption": "Dynon Skyview System Scheme",
+      "image_type": "schematic"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-027",
+    "observation": "Coolant temperature climbing above normal in cruise. Thermostat was just replaced. Wondering if the hose routing is correct \u2014 there are a lot of lines back there.",
+    "ground_truth_fault_code": "High coolant temperature indication",
+    "ground_truth_figure": "Fig.  75-1",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Engine Cooling (Ch 75)",
+    "page_reference": "75-5",
+    "rationale": "High coolant temp after thermostat replacement maps to 'High coolant temperature indication'. The cooling system scheme shows hose routing to verify inlet/outlet connections.",
+    "image_dependency": "connection_identification",
+    "image_dependency_description": "Figure shows cooling system circuit with thermostat position, radiator connections, and hose routing between engine block and heat exchanger. Needed to verify correct hose connections (inlet vs outlet) at the thermostat after replacement.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Fig.  75-1",
+      "page": 712,
+      "caption": "Cooling System Scheme",
+      "image_type": "schematic"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-028",
+    "observation": "Flaps only deploy about half way. The lever in the cockpit reaches full travel. Something must be limiting the push rod movement.",
+    "ground_truth_fault_code": "Flaps do not move when flap control arm is actuated",
+    "ground_truth_figure": "Fig.  27-16",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Flight Controls (Ch 27)",
+    "page_reference": "27-48",
+    "rationale": "Flaps only deploy halfway despite full lever travel maps to 'Flaps do not move when flap control arm is actuated'. The flap control system figure shows linkage geometry and mechanical stops.",
+    "image_dependency": "signal_path_tracing",
+    "image_dependency_description": "Figure shows flap control linkage: cockpit lever \u2192 push rods \u2192 bell cranks \u2192 flap. Needed to identify mechanical stops, leverage ratios, and potential interference points that could limit flap travel despite full lever range.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Fig.  27-16",
+      "page": 332,
+      "caption": "Wing Flap Control System",
+      "image_type": "system_diagram"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-029",
+    "observation": "Hearing a slight exhaust leak on the right side of the engine. Can smell exhaust in the cockpit when the heater is on.",
+    "ground_truth_fault_code": "Exhaust gas leaks into the cockpit",
+    "ground_truth_figure": "Fig.  78-1",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Exhaust (Ch 78)",
+    "page_reference": "78-2",
+    "rationale": "Exhaust smell in cockpit with heater on maps directly to 'Exhaust gas leaks into the cockpit'. The exhaust system figure shows heat exchanger junction where leaks contaminate cabin air.",
+    "image_dependency": "spatial_location",
+    "image_dependency_description": "Figure shows exhaust tubes (2) from each cylinder connecting to muffler (1), with heat exchangers integrated into the exhaust path. Needed to identify the junction between exhaust manifold and heat exchanger where a leak would contaminate cabin air.",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Fig.  78-1",
+      "page": 759,
+      "caption": "Exhaust System",
+      "image_type": "system_diagram"
+    },
+    "ambiguous_alternatives": [
+      "Burning smell in the cockpit",
+      "Indication of exhaust gas leaks on the engine cowling"
+    ]
+  },
+  {
+    "id": "EVAL-IMG-030",
+    "observation": "After brake pad replacement, I'm not sure which way the allen bolts go back in. There seem to be several and I don't want to overtorque one side.",
+    "ground_truth_fault_code": "Rapid disc and lining wear",
+    "ground_truth_figure": "Fig.  32-15",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Landing Gear \u2014 Brakes (Ch 32)",
+    "page_reference": "32-34",
+    "rationale": "Brake caliper bolt reassembly after pad replacement relates to 'Rapid disc and lining wear' \u2014 incorrect bolt torque pattern causes uneven clamping leading to rapid wear.",
+    "image_dependency": "assembly_sequence",
+    "image_dependency_description": "Figure shows Beringer brake caliper with numbered bolt positions indicating the correct tightening sequence. Needed to ensure even clamping force by following the proper torque pattern.",
+    "difficulty_tier": "easy",
+    "observation_type": "part_replacement",
+    "figure_reference": {
+      "figure_label": "Fig.  32-15",
+      "page": 426,
+      "caption": "Order of Tightening the Allen Bolts, Beringer Jig",
+      "image_type": "procedure_illustration"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-031",
+    "observation": "Cockpit is fogging up badly in humid conditions. The eyeball vents seem blocked. Where do the NACA intakes feed into the cabin?",
+    "ground_truth_fault_code": "Ventilating system supplies cold air when set to OFF",
+    "ground_truth_figure": "Fig.  21-1",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Air Conditioning (Ch 21)",
+    "page_reference": "21-3",
+    "rationale": "Cockpit fogging with blocked vents maps to 'Ventilating system supplies cold air when set to OFF' \u2014 ventilation path blockage per the figure's NACA intake routing.",
+    "image_dependency": "spatial_location",
+    "image_dependency_description": "Figure shows NACA intakes (6) on fuselage sides, duct routing to eyeball vents (5) in cockpit. Needed to identify the duct path from external intakes to cabin vents to locate the restriction point.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Fig.  21-1",
+      "page": 215,
+      "caption": "Cockpit Ventilation (page 1 of 2)",
+      "image_type": "system_diagram"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-032",
+    "observation": "Cabin heat only blows on the right side. Left footwell is cold. Heat control seems to work \u2014 warm air comes out, just not evenly.",
+    "ground_truth_fault_code": "Heating system supplies warm air when set to OFF",
+    "ground_truth_figure": "Fig.  21-4",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Air Conditioning (Ch 21)",
+    "page_reference": "21-8",
+    "rationale": "Heat only on right side maps to 'Heating system supplies warm air when set to OFF' \u2014 asymmetric distribution duct issue shown in the cockpit heating figure.",
+    "image_dependency": "spatial_location",
+    "image_dependency_description": "Figure shows heating air routing from exhaust heat exchangers through distribution ducting to left and right cabin outlets. Needed to identify the split point where left-side ducting diverges and could be blocked.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Fig.  21-4",
+      "page": 221,
+      "caption": "Cockpit Heating",
+      "image_type": "system_diagram"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-033",
+    "observation": "There's a weep of brake fluid at the nose wheel brake connection. The banjo bolt looks tight but there's a copper washer that might be the wrong thickness.",
+    "ground_truth_fault_code": "Unable to obtain sufficient hydraulic brake pressure, excessive toe pedal travel, or spongy pedal",
+    "ground_truth_figure": "Fig.  32-18",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Landing Gear \u2014 Brakes (Ch 32)",
+    "page_reference": "32-42",
+    "rationale": "Brake fluid weep at banjo fitting maps to 'Unable to obtain sufficient hydraulic brake pressure, excessive toe pedal travel, or spongy pedal' \u2014 fitting leak causes pressure loss.",
+    "image_dependency": "part_identification",
+    "image_dependency_description": "Figure shows nose wheel brake banjo fitting assembly detail with bolt, copper crush washers, and brake line connection. Needed to verify correct washer type, quantity, and placement for a seal.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "figure_reference": {
+      "figure_label": "Fig.  32-18",
+      "page": 435,
+      "caption": "Nose Banjo Fittings",
+      "image_type": "exploded_view"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-034",
+    "observation": "Oil is dripping from the bottom of the engine cowl. Can't tell if it's coming from the oil tank, a line, or the engine itself. Where are the likely drain points?",
+    "ground_truth_fault_code": "Excessive oil consumption",
+    "ground_truth_figure": "Fig.  71-1",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Power Plant (Ch 71)",
+    "page_reference": "71-2",
+    "rationale": "Oil dripping from engine cowl bottom maps to 'Excessive oil consumption'. The power plant figure shows oil-carrying component locations to identify leak source.",
+    "image_dependency": "spatial_location",
+    "image_dependency_description": "Figure shows power plant installation with engine, oil tank, oil lines, and accessory positions. Needed to identify which oil-carrying components are located where drips would emerge from the bottom of the cowl.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Fig.  71-1",
+      "page": 656,
+      "caption": "Power Plant",
+      "image_type": "location_diagram"
+    },
+    "ambiguous_alternatives": [
+      "Low oil pressure",
+      "High oil temperature"
+    ]
+  },
+  {
+    "id": "EVAL-IMG-035",
+    "observation": "Doing the 100-hour fuel filter inspection. The filter bowl has two o-rings \u2014 do they both go back the same way or is there an up/down orientation?",
+    "ground_truth_fault_code": "Insufficient fuel flow",
+    "ground_truth_figure": "Fig.  28-4",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Fuel System (Ch 28)",
+    "page_reference": "28-14",
+    "rationale": "Fuel filter o-ring orientation during reassembly relates to 'Insufficient fuel flow' \u2014 incorrect o-ring placement restricts fuel through the filter.",
+    "image_dependency": "assembly_sequence",
+    "image_dependency_description": "Figure shows fuel filter in exploded view with bowl, filter element, and o-ring positions marked. Needed to identify correct o-ring placement locations and orientation for proper seal.",
+    "difficulty_tier": "easy",
+    "observation_type": "part_replacement",
+    "figure_reference": {
+      "figure_label": "Fig.  28-4",
+      "page": 355,
+      "caption": "Fuel Filter Removal / Installation",
+      "image_type": "exploded_view"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-036",
+    "observation": "After replacing the elevator trim actuator, the trim tab is at full nose-down when the indicator shows neutral. Need to verify the rigging reference point.",
+    "ground_truth_fault_code": "Stabilizer does not move up or down when actuating the trim switch",
+    "ground_truth_figure": "Fig.  27-12",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Flight Controls (Ch 27)",
+    "page_reference": "27-42",
+    "rationale": "Trim tab at wrong position after actuator replacement maps to 'Stabilizer does not move up or down when actuating the trim switch'. The trim adjustment figure shows calibration reference marks.",
+    "image_dependency": "measurement_verification",
+    "image_dependency_description": "Figure shows trim system adjustment reference marks, measurement points, and neutral position indicators on the actuator rod. Needed to set the correct trim tab position corresponding to cockpit indicator neutral.",
+    "difficulty_tier": "medium",
+    "observation_type": "operational_anomaly",
+    "figure_reference": {
+      "figure_label": "Fig.  27-12",
+      "page": 326,
+      "caption": "Trim System Adjustment",
+      "image_type": "procedure_illustration"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-037",
+    "observation": "Reinstalling the propeller after inspection. The manual says to torque the bolts in sequence but I can't figure out the pattern from the text alone.",
+    "ground_truth_fault_code": "Engine vibration",
+    "ground_truth_figure": "Fig.  61-2",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Propeller (Ch 61)",
+    "page_reference": "61-5",
+    "rationale": "Propeller bolt torque sequence maps to 'Engine vibration' \u2014 incorrect torque pattern causes propeller imbalance and vibration.",
+    "image_dependency": "assembly_sequence",
+    "image_dependency_description": "Figure shows propeller flange bolt circle with numbered tightening sequence in a star/cross pattern. Needed to determine which bolt to torque next to ensure even clamping pressure.",
+    "difficulty_tier": "easy",
+    "observation_type": "part_replacement",
+    "figure_reference": {
+      "figure_label": "Fig.  61-2",
+      "page": 648,
+      "caption": "Bolt tightening sequence",
+      "image_type": "procedure_illustration"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-038",
+    "observation": "Found a crack in the composite skin near the wing root fairing area. Need to identify the structural frame underneath to assess if it's a cosmetic vs structural issue.",
+    "ground_truth_fault_code": "Landing Gear Sags",
+    "ground_truth_figure": "Fig.  53-1",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Fuselage (Ch 53)",
+    "page_reference": "53-6",
+    "rationale": "Fuselage crack near wing root fairing maps to 'Landing Gear Sags' \u2014 wing root area is primary load path for landing gear; structural damage here causes gear geometry shift.",
+    "image_dependency": "spatial_location",
+    "image_dependency_description": "Figure shows fuselage structural arrangement with frames, bulkheads, stringers, and their positions relative to external skin. Needed to determine whether the crack location overlies a primary structural member or is in a non-structural area.",
+    "difficulty_tier": "hard",
+    "observation_type": "inspection_finding",
+    "figure_reference": {
+      "figure_label": "Fig.  53-1",
+      "page": 580,
+      "caption": "Fuselage Structure",
+      "image_type": "location_diagram"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-039",
+    "observation": "One of the cowling fasteners is stripped and I need to replace it. There are different styles of fasteners on upper vs lower cowl halves. Which type is on the bottom?",
+    "ground_truth_fault_code": "Indication of exhaust gas leaks on the engine cowling",
+    "ground_truth_figure": "Fig.  71-2",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Power Plant (Ch 71)",
+    "page_reference": "71-9",
+    "rationale": "Cowling fastener identification relates to 'Indication of exhaust gas leaks on the engine cowling' \u2014 stripped fastener allows cowl gap that reveals exhaust residue and requires correct fastener type for seal.",
+    "image_dependency": "part_identification",
+    "image_dependency_description": "Figure shows engine cowling upper and lower halves with fastener types and positions annotated. Needed to identify the specific fastener type used on the lower cowl for replacement ordering.",
+    "difficulty_tier": "easy",
+    "observation_type": "part_replacement",
+    "figure_reference": {
+      "figure_label": "Fig.  71-2",
+      "page": 663,
+      "caption": "Engine Cowlings Removal / Installation",
+      "image_type": "exploded_view"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-040",
+    "observation": "After replacing the ignition leads, engine is running rough. Want to double-check the firing order. Cylinders aren't numbered anywhere on this Rotax engine.",
+    "ground_truth_fault_code": "Engine runs irregularly or misfires occasionally",
+    "ground_truth_figure": "Fig.  74-2",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Ignition (Ch 74)",
+    "page_reference": "74-5",
+    "rationale": "Rough running after ignition lead replacement maps to 'Engine runs irregularly or misfires occasionally'. The firing order figure confirms cylinder numbering for correct lead routing.",
+    "image_dependency": "spatial_location",
+    "image_dependency_description": "Figure shows Rotax engine cylinder numbering (1-2-3-4) from forward perspective with firing order. Needed to confirm which physical cylinder corresponds to which number for correct ignition lead routing.",
+    "difficulty_tier": "easy",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Fig.  74-2",
+      "page": 702,
+      "caption": "Firing Order",
+      "image_type": "procedure_illustration"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-041",
+    "observation": "Brakes are squealing on landing rollout. Pads still have material left but I want to check if they're worn unevenly. What does normal vs abnormal pad wear look like?",
+    "ground_truth_fault_code": "Rapid disc and lining wear",
+    "ground_truth_figure": "Fig.  32-23",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Landing Gear \u2014 Brakes (Ch 32)",
+    "page_reference": "32-46",
+    "rationale": "Brake pad uneven wear and squealing maps to 'Rapid disc and lining wear'. The brake pads figure shows acceptable vs unacceptable wear patterns.",
+    "image_dependency": "visual_inspection_criteria",
+    "image_dependency_description": "Figure shows brake pad acceptable/unacceptable wear patterns and minimum thickness indicators. Needed to determine whether the observed wear pattern is normal or indicates misalignment requiring correction.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "figure_reference": {
+      "figure_label": "Fig.  32-23",
+      "page": 439,
+      "caption": "Brake Pads",
+      "image_type": "inspection_diagram"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-042",
+    "observation": "Have a dent about 15mm deep in the fuselage composite skin. It hasn't cracked through but it's delaminated at the edges. What class of repair is this?",
+    "ground_truth_fault_code": "Decrease of light transmission (milky appearance)",
+    "ground_truth_figure": "Fig.  51-1",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Structures \u2014 Repair (Ch 51)",
+    "page_reference": "51-6",
+    "rationale": "Composite delamination assessment maps to 'Decrease of light transmission (milky appearance)' \u2014 delamination causes milky appearance in transparent/translucent composite areas; repair class figure shows severity thresholds.",
+    "image_dependency": "visual_inspection_criteria",
+    "image_dependency_description": "Figure shows Class 3 repair criteria with illustrated examples of damage severity, delamination patterns, and depth thresholds. Needed to classify the described damage and determine appropriate repair category.",
+    "difficulty_tier": "hard",
+    "observation_type": "inspection_finding",
+    "figure_reference": {
+      "figure_label": "Fig.  51-1",
+      "page": 556,
+      "caption": "Repair Class 3",
+      "image_type": "inspection_diagram"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-043",
+    "observation": "Need to weigh the aircraft for CG calculation. The manual references fuselage station 59.50 for the landing gear datum but I'm not sure where that is physically on the airplane.",
+    "ground_truth_fault_code": "Incorrect indication or pointer oscillates",
+    "ground_truth_figure": "Figure 5.2.1",
+    "manual_source": "SC10000AMM",
+    "section_system": "General (5.2)",
+    "page_reference": "5.2 p.31",
+    "rationale": "W&B datum identification for CG calculation relates to 'Incorrect indication or pointer oscillates' \u2014 incorrect datum placement causes erroneous CG reading on the indicator.",
+    "image_dependency": "measurement_verification",
+    "image_dependency_description": "Figure shows aircraft geometry with fuselage station numbers mapped to physical locations on the airframe. Needed to identify where F.S. 59.50 (3X3 landing gear) physically falls on the aircraft for scale placement.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "figure_reference": {
+      "figure_label": "Figure 5.2.1",
+      "page": 31,
+      "caption": "Aircraft Geometry * - 3X3 Landing Gear is at F.S. 59.50",
+      "image_type": "dimensional_drawing"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-044",
+    "observation": "ELT did a false activation on the ground. Want to check if the G-switch connection is correct or if there's a wiring issue at the remote panel.",
+    "ground_truth_fault_code": "Warning indication incorrect",
+    "ground_truth_figure": "Figure 5.4.14.10",
+    "manual_source": "SC10000AMM",
+    "section_system": "Electrical System (5.4.14)",
+    "page_reference": "5.4.14 p.101",
+    "rationale": "ELT false activation maps to 'Warning indication incorrect'. The ELT schematic shows G-switch wiring to identify trigger circuit faults.",
+    "image_dependency": "connection_identification",
+    "image_dependency_description": "Figure shows ELT wiring connections between RCPI unit, G-switch sensor, remote panel, and antenna. Needed to identify the G-switch circuit connections and potential short/open paths that could cause inadvertent activation.",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Figure 5.4.14.10",
+      "page": 101,
+      "caption": "ELT Schematic",
+      "image_type": "schematic"
+    },
+    "ambiguous_alternatives": []
+  },
+  {
+    "id": "EVAL-IMG-045",
+    "observation": "Stall warning horn goes off too early \u2014 activates about 10 knots before actual stall. Need to adjust the vane position but not sure which way to move it.",
+    "ground_truth_fault_code": "Stall warning comes on well above stalling speed",
+    "ground_truth_figure": "Figure 6.3.20.1",
+    "manual_source": "SC10000AMM",
+    "section_system": "Stall Warning (6.3.20)",
+    "page_reference": "6.3.20 p.290",
+    "rationale": "Stall warning activates too early maps directly to 'Stall warning comes on well above stalling speed'. The stall warning vane figure shows adjustment mechanism direction.",
+    "image_dependency": "measurement_verification",
+    "image_dependency_description": "Figure shows stall warning vane mounting on wing leading edge with adjustment slot/marks and switch contact geometry. Needed to determine which direction to reposition the vane to raise the activation speed threshold.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "figure_reference": {
+      "figure_label": "Figure 6.3.20.1",
+      "page": 290,
+      "caption": "Stall Warning Vane",
+      "image_type": "procedure_illustration"
+    },
+    "ambiguous_alternatives": []
+  }
+]

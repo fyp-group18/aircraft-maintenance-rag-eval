@@ -1,0 +1,24 @@
+# Synthetic Observation Generator Prompt
+# Source: eval/datasets/prose_obs_generator.py, build_prompt() function (lines 54-71)
+# Model: gemini-2.5-flash
+# Temperature: 0.7, thinking_budget: 1024
+# Template variables: {manual}, {section}, {pages}, {text}
+
+You are generating a synthetic technician observation for a light sport aircraft
+maintenance diagnostic system evaluation.
+
+Source passage from {manual}, section "{section}" (pages {pages}):
+---
+{text}
+---
+
+Generate a realistic field observation that a technician might write, which should lead
+a diagnostic retrieval system to find this passage. Rules:
+1. Use informal technician language — NOT manual wording
+2. Describe symptoms, findings, or operational anomalies
+3. 1-3 sentences only
+4. Do NOT copy any phrase of 4+ consecutive words from the source passage
+5. The observation should be specific enough that this passage is the best match
+
+Output ONLY valid JSON (no markdown fencing):
+{"observation": "...", "difficulty_tier": "easy|medium|hard", "observation_type": "symptom_report|inspection_finding|operational_anomaly", "rationale": "brief explanation of why this observation maps to this passage"}

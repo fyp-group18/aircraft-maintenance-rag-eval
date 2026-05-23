@@ -1,0 +1,514 @@
+[
+  {
+    "id": "SC-FC-01",
+    "fault_code": "Control sticks are displaced when ailerons are in neutral"
+  },
+  {
+    "id": "SC-FC-02",
+    "fault_code": "Improper aileron travel"
+  },
+  {
+    "id": "SC-FC-03",
+    "fault_code": "Lost motion in control sticks"
+  },
+  {
+    "id": "SC-FC-04",
+    "fault_code": "Excessive resistance to movement of control sticks"
+  },
+  {
+    "id": "SC-FC-05",
+    "fault_code": "Full elevator travel cannot be achieved"
+  },
+  {
+    "id": "SC-FC-06",
+    "fault_code": "Stabilizer does not move up or down when actuating the trim switch"
+  },
+  {
+    "id": "SC-FC-07",
+    "fault_code": "Flaps do not move when flap control arm is actuated"
+  },
+  {
+    "id": "SC-FC-08",
+    "fault_code": "Flap control arm cannot be actuated"
+  },
+  {
+    "id": "SC-FC-09",
+    "fault_code": "Flaps do not move in unison"
+  },
+  {
+    "id": "SC-FC-10",
+    "fault_code": "Flaps won't stay in position at second or third notch"
+  },
+  {
+    "id": "SC-FC-11",
+    "fault_code": "Stall warning comes on well above stalling speed"
+  },
+  {
+    "id": "SC-FC-12",
+    "fault_code": "Stall warning does comes on at a speed less than 6 mph above the stall"
+  },
+  {
+    "id": "SC-FC-13",
+    "fault_code": "Stall warning does not work"
+  },
+  {
+    "id": "SC-LG-01",
+    "fault_code": "Landing Gear Sags"
+  },
+  {
+    "id": "SC-LG-02",
+    "fault_code": "Shocks Bottom on Landing"
+  },
+  {
+    "id": "SC-LG-03",
+    "fault_code": "Tail Wheel does not respond to rudder pedal"
+  },
+  {
+    "id": "SC-LG-04",
+    "fault_code": "Tail Wheel Shimmies"
+  },
+  {
+    "id": "SC-LG-05",
+    "fault_code": "Tail Wheel does not Swivel"
+  },
+  {
+    "id": "SC-LG-06",
+    "fault_code": "Tail Wheel does not absorb shock"
+  },
+  {
+    "id": "SC-LG-07",
+    "fault_code": "Brakes drag"
+  },
+  {
+    "id": "SC-LG-08",
+    "fault_code": "Piston Does Not Retract"
+  },
+  {
+    "id": "SC-LG-09",
+    "fault_code": "Brakes inoperative"
+  },
+  {
+    "id": "SC-LG-10",
+    "fault_code": "Parking brake inoperative"
+  },
+  {
+    "id": "SC-LG-11",
+    "fault_code": "Unable to obtain sufficient hydraulic brake pressure, excessive toe pedal travel, or spongy pedal"
+  },
+  {
+    "id": "SC-LG-12",
+    "fault_code": "Rapid disc and lining wear"
+  },
+  {
+    "id": "SC-LG-13",
+    "fault_code": "Brakes will not hold"
+  },
+  {
+    "id": "SC-EN-01",
+    "fault_code": "Engine does not start"
+  },
+  {
+    "id": "SC-EN-02",
+    "fault_code": "Irregular idling"
+  },
+  {
+    "id": "SC-EN-03",
+    "fault_code": "Rough running"
+  },
+  {
+    "id": "SC-EN-04",
+    "fault_code": "Poor acceleration"
+  },
+  {
+    "id": "SC-EN-05",
+    "fault_code": "Low power"
+  },
+  {
+    "id": "SC-EN-06",
+    "fault_code": "Low oil pressure"
+  },
+  {
+    "id": "SC-EN-07",
+    "fault_code": "High oil temperature"
+  },
+  {
+    "id": "SC-FS-01",
+    "fault_code": "Filler Cap Leaks"
+  },
+  {
+    "id": "SC-FS-02",
+    "fault_code": "Leak in Fuel Line"
+  },
+  {
+    "id": "SC-EP-01",
+    "fault_code": "No Operation (alternator)"
+  },
+  {
+    "id": "SC-EP-02",
+    "fault_code": "Low Voltage"
+  },
+  {
+    "id": "SC-EP-03",
+    "fault_code": "High Voltage"
+  },
+  {
+    "id": "SC-EP-04",
+    "fault_code": "Starter turns engine slowly when cold"
+  },
+  {
+    "id": "SC-EP-05",
+    "fault_code": "Starter turns engine slowly when hot"
+  },
+  {
+    "id": "SC-EP-06",
+    "fault_code": "When starter engages, it makes a loud grinding noise"
+  },
+  {
+    "id": "SC-EP-07",
+    "fault_code": "When the starter is engaged, there is a click and the engine does not turn"
+  },
+  {
+    "id": "SC-EP-08",
+    "fault_code": "Starter drive gear stays engaged for some length of time after the start button released"
+  },
+  {
+    "id": "SC-LT-01",
+    "fault_code": "Bulb does not light up"
+  },
+  {
+    "id": "AS-AC-01",
+    "fault_code": "Burning smell in the cockpit"
+  },
+  {
+    "id": "AS-AC-02",
+    "fault_code": "Ventilating system supplies cold air when set to OFF"
+  },
+  {
+    "id": "AS-AC-03",
+    "fault_code": "Heating system supplies warm air when set to OFF"
+  },
+  {
+    "id": "AS-CO-01",
+    "fault_code": "GNC 255A does not power on"
+  },
+  {
+    "id": "AS-CO-02",
+    "fault_code": "No Nav audio"
+  },
+  {
+    "id": "AS-CO-03",
+    "fault_code": "No audio in Com"
+  },
+  {
+    "id": "AS-CO-04",
+    "fault_code": "GNC 255A does not transmit"
+  },
+  {
+    "id": "AS-CO-05",
+    "fault_code": "Intercom does not work"
+  },
+  {
+    "id": "AS-CO-06",
+    "fault_code": "No voice activation, or must talk too loud"
+  },
+  {
+    "id": "AS-FU-01",
+    "fault_code": "Filler cap leaks"
+  },
+  {
+    "id": "AS-FU-02",
+    "fault_code": "Fuel connector(s) leak"
+  },
+  {
+    "id": "AS-FU-03",
+    "fault_code": "Insufficient fuel flow"
+  },
+  {
+    "id": "AS-FU-04",
+    "fault_code": "Fuel quantity indicator reading incorrect"
+  },
+  {
+    "id": "AS-FU-05",
+    "fault_code": "No fuel flow to the engine fuel pump"
+  },
+  {
+    "id": "AS-FU-06",
+    "fault_code": "Fuel starvation after start up"
+  },
+  {
+    "id": "AS-FU-07",
+    "fault_code": "Erratic fuel quantity indicator readings"
+  },
+  {
+    "id": "AS-FU-08",
+    "fault_code": "Fuel quantity indicator indicates inaccurate fuel level"
+  },
+  {
+    "id": "AS-IR-01",
+    "fault_code": "Hobbs meter does not operate"
+  },
+  {
+    "id": "AS-IR-02",
+    "fault_code": "Warning indication incorrect"
+  },
+  {
+    "id": "AS-IR-03",
+    "fault_code": "Warning lamp (stall warning system) does not operate"
+  },
+  {
+    "id": "AS-IR-04",
+    "fault_code": "Buzzer (stall warning system) does not operate"
+  },
+  {
+    "id": "AS-IR-05",
+    "fault_code": "ACI stall warner does not operate"
+  },
+  {
+    "id": "AS-IR-06",
+    "fault_code": "Control stick shaker (stall warning system) does not operate"
+  },
+  {
+    "id": "AS-IR-07",
+    "fault_code": "Stall warning transducer does not operate (Test button activates the system)"
+  },
+  {
+    "id": "AS-LI-01",
+    "fault_code": "Both position lights do not operate"
+  },
+  {
+    "id": "AS-LI-02",
+    "fault_code": "One position light does not operate"
+  },
+  {
+    "id": "AS-LI-03",
+    "fault_code": "Landing light not operate"
+  },
+  {
+    "id": "AS-LI-04",
+    "fault_code": "Decrease of light transmission (milky appearance)"
+  },
+  {
+    "id": "AS-NA-01",
+    "fault_code": "Low or sluggish airspeed indication. Normal altimeter and vertical speed indication"
+  },
+  {
+    "id": "AS-NA-02",
+    "fault_code": "Incorrect or sluggish response on all three pitot-static instruments"
+  },
+  {
+    "id": "AS-NA-03",
+    "fault_code": "Pointer does not set on zero (VSI)"
+  },
+  {
+    "id": "AS-NA-04",
+    "fault_code": "Pointer fails to respond (VSI)"
+  },
+  {
+    "id": "AS-NA-05",
+    "fault_code": "Pointer oscillates or fails to respond (VSI)"
+  },
+  {
+    "id": "AS-NA-06",
+    "fault_code": "Pointer fails to respond or indicates improperly (ASI)"
+  },
+  {
+    "id": "AS-NA-07",
+    "fault_code": "Incorrect indication or pointer oscillates (ASI)"
+  },
+  {
+    "id": "AS-NA-08",
+    "fault_code": "Excessive card error (compass)"
+  },
+  {
+    "id": "AS-NA-09",
+    "fault_code": "Excessive card oscillation (compass)"
+  },
+  {
+    "id": "AS-NA-10",
+    "fault_code": "Card sticks (compass)"
+  },
+  {
+    "id": "AS-NA-11",
+    "fault_code": "Card does not move when compensating bolts are turned (compass)"
+  },
+  {
+    "id": "AS-PR-01",
+    "fault_code": "Engine vibration"
+  },
+  {
+    "id": "AS-PP-01",
+    "fault_code": "Engine does not start"
+  },
+  {
+    "id": "AS-PP-02",
+    "fault_code": "Starting speed low"
+  },
+  {
+    "id": "AS-PP-03",
+    "fault_code": "Engine idles rough after warm-up period, smoky exhaust emission"
+  },
+  {
+    "id": "AS-PP-04",
+    "fault_code": "Engine runs irregularly or misfires occasionally"
+  },
+  {
+    "id": "AS-PP-05",
+    "fault_code": "Engine keeps running with ignition off"
+  },
+  {
+    "id": "AS-PP-06",
+    "fault_code": "Engine runs too hot, oil temperature exceeds 130 \u00b0C"
+  },
+  {
+    "id": "AS-PP-07",
+    "fault_code": "Knocking under load"
+  },
+  {
+    "id": "AS-PP-08",
+    "fault_code": "Excessive oil consumption"
+  },
+  {
+    "id": "AS-PP-09",
+    "fault_code": "Low oil pressure"
+  },
+  {
+    "id": "AS-PP-10",
+    "fault_code": "High oil pressure"
+  },
+  {
+    "id": "AS-PP-11",
+    "fault_code": "Engine hard to start at low temperature"
+  },
+  {
+    "id": "AS-EF-01",
+    "fault_code": "Insufficient fuel pressure"
+  },
+  {
+    "id": "AS-EF-02",
+    "fault_code": "Fluctuating fuel flow indications"
+  },
+  {
+    "id": "AS-IG-01",
+    "fault_code": "Engine does not start/not easy to start (ignition)"
+  },
+  {
+    "id": "AS-IG-02",
+    "fault_code": "Engine runs irregularly or misfires (ignition)"
+  },
+  {
+    "id": "AS-EC-01",
+    "fault_code": "Engine will not start (controls)"
+  },
+  {
+    "id": "AS-EC-02",
+    "fault_code": "Cannot control the engine"
+  },
+  {
+    "id": "AS-EC-03",
+    "fault_code": "Engine does not get to maximum RPM"
+  },
+  {
+    "id": "AS-EC-04",
+    "fault_code": "Engine does not get to idle"
+  },
+  {
+    "id": "AS-EI-01",
+    "fault_code": "No RPM indication"
+  },
+  {
+    "id": "AS-EI-02",
+    "fault_code": "Incorrect RPM indication"
+  },
+  {
+    "id": "AS-EI-03",
+    "fault_code": "No coolant temperature indication"
+  },
+  {
+    "id": "AS-EI-04",
+    "fault_code": "High coolant temperature indication"
+  },
+  {
+    "id": "AS-EI-05",
+    "fault_code": "No exhaust gas temperature indication"
+  },
+  {
+    "id": "AS-EI-06",
+    "fault_code": "High exhaust gas temperature indication"
+  },
+  {
+    "id": "AS-EX-01",
+    "fault_code": "The exhaust system makes too much noise"
+  },
+  {
+    "id": "AS-EX-02",
+    "fault_code": "Too much vibration (exhaust)"
+  },
+  {
+    "id": "AS-EX-03",
+    "fault_code": "Exhaust gas leaks into the cockpit"
+  },
+  {
+    "id": "AS-EX-04",
+    "fault_code": "Indication of exhaust gas leaks on the engine cowling"
+  },
+  {
+    "id": "AS-OI-01",
+    "fault_code": "High oil temperature indication"
+  },
+  {
+    "id": "AS-OI-02",
+    "fault_code": "Low oil pressure indication"
+  },
+  {
+    "id": "AS-FC-12",
+    "fault_code": "Card does not move when compensating bolts are turned"
+  },
+  {
+    "id": "AS-FC-13",
+    "fault_code": "Card sticks"
+  },
+  {
+    "id": "AS-FC-14",
+    "fault_code": "Engine does not start/not easy to start"
+  },
+  {
+    "id": "AS-FC-15",
+    "fault_code": "Engine runs irregularly or misfires"
+  },
+  {
+    "id": "AS-FC-16",
+    "fault_code": "Engine will not start"
+  },
+  {
+    "id": "AS-FC-17",
+    "fault_code": "Excessive card error"
+  },
+  {
+    "id": "AS-FC-18",
+    "fault_code": "Excessive card oscillation"
+  },
+  {
+    "id": "AS-FC-19",
+    "fault_code": "Incorrect indication or pointer oscillates"
+  },
+  {
+    "id": "SC-FC-14",
+    "fault_code": "No Operation"
+  },
+  {
+    "id": "AS-FC-20",
+    "fault_code": "Pointer does not set on zero"
+  },
+  {
+    "id": "AS-FC-21",
+    "fault_code": "Pointer fails to respond"
+  },
+  {
+    "id": "AS-FC-22",
+    "fault_code": "Pointer fails to respond or indicates improperly"
+  },
+  {
+    "id": "AS-FC-23",
+    "fault_code": "Pointer oscillates or fails to respond"
+  }
+]

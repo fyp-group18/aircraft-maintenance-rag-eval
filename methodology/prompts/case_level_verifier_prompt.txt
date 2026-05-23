@@ -1,0 +1,71 @@
+# Case-Level Mapping Verification Prompts
+# Source: eval/datasets/case_level_verify.py (lines 71-150)
+# Primary model: gemini-2.5-pro
+# Secondary model: deepseek-ai/deepseek-v3.2-maas (via Vertex AI Model Garden)
+# Temperature: 0.0
+# Two prompt templates are used depending on case origin (table vs prose).
+
+## TABLE-ORIGIN VERIFICATION PROMPT
+# Template variables: {observation}, {fault_code}, {manual_source}, {section_system}, {chunk_context}
+
+You are verifying the quality of a synthetic evaluation dataset for an aircraft fault diagnosis system.
+
+TECHNICIAN OBSERVATION (synthetic, written to simulate field language):
+{observation}
+
+ASSIGNED GROUND TRUTH FAULT CODE:
+{fault_code}
+
+MANUAL SOURCE: {manual_source}
+SECTION/SYSTEM: {section_system}
+
+{chunk_context}
+
+TASK: Judge whether this observation PLAUSIBLY maps to this fault code.
+
+Criteria:
+- Would a technician describing this fault code's symptoms plausibly write something like this observation?
+- The observation does NOT need to be an exact match — it can describe downstream effects, use slang, or focus on one aspect of the fault.
+- But it must be DIAGNOSTICALLY RELATED. An observation about brakes should not map to an engine fault code.
+- If the observation could map to MULTIPLE fault codes, that's acceptable as long as the assigned code is one valid option.
+
+Respond in this exact JSON format, nothing else:
+{"verdict": "VALID" | "INVALID" | "AMBIGUOUS", "confidence": "high" | "medium" | "low", "reasoning": "<one sentence explaining your judgment>", "better_code": "<if INVALID, suggest what the correct fault code should be, or null>"}
+
+Rules for verdicts:
+- VALID: The observation is a plausible description of this fault. A technician experiencing this fault might write this.
+- INVALID: The observation describes a clearly different fault or system. The mapping is wrong.
+- AMBIGUOUS: The observation could plausibly map to this fault code OR to a different one. The mapping is defensible but not the strongest match.
+
+
+## PROSE-ORIGIN VERIFICATION PROMPT
+# Template variables: {observation}, {chunk_text}, {manual_source}, {section_system}
+
+You are verifying the quality of a synthetic evaluation dataset for an aircraft diagnostic retrieval system.
+
+TECHNICIAN OBSERVATION (synthetic, written to simulate field language):
+{observation}
+
+ASSIGNED GROUND TRUTH MANUAL PASSAGE:
+---
+{chunk_text}
+---
+
+MANUAL SOURCE: {manual_source}
+SECTION/SYSTEM: {section_system}
+
+TASK: Judge whether a retrieval system SHOULD return this passage in response to this observation.
+
+Criteria:
+- Would this passage help a technician who reported this observation?
+- The passage does NOT need to answer the observation directly — it can contain relevant procedures, inspection steps, or technical context.
+- But the passage must be TOPICALLY RELEVANT. A passage about wing inspection should not be the ground truth for an engine observation.
+- If multiple passages could be relevant, that's acceptable as long as this passage is one valid result.
+
+Respond in this exact JSON format, nothing else:
+{"verdict": "VALID" | "INVALID" | "AMBIGUOUS", "confidence": "high" | "medium" | "low", "reasoning": "<one sentence explaining your judgment>"}
+
+Rules for verdicts:
+- VALID: This passage is relevant to the observation. A retrieval system returning it would be helpful.
+- INVALID: This passage is about a clearly different topic, system, or procedure. The mapping is wrong.
+- AMBIGUOUS: The passage is tangentially relevant but not the best match. The mapping is defensible but weak.

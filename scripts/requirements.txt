@@ -1,0 +1,5 @@
+# Core dependencies for scoring and verification scripts
+# Only google-genai is required for LLM-based scoring (judge_scorer.py)
+# All other scripts use Python stdlib only.
+
+google-genai>=1.0.0          # Vertex AI generative API (judge_scorer.py, cross_model_verify.py, case_level_verify.py)
