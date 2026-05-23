@@ -1,0 +1,2273 @@
+[
+  {
+    "id": "EVAL-PROSE-001",
+    "observation": "During the engine run-up, the primary electrical bus voltage was steadily dropping. On closer inspection, the main power wire leading from the gear-driven generator assembly showed signs of arcing at its terminal, indicating a poor connection and intermittent power output.",
+    "ground_truth_chunk_id": "ca4aef6a-3d2a-40d5-ba3d-b6b096abec92",
+    "ground_truth_fault_code": "Low Voltage",
+    "manual_source": "SC10000AMM",
+    "section_system": "Electrical",
+    "page_reference": "275",
+    "rationale": "The observation describes a physical defect (frayed cable) on the alternator's wiring, which directly aligns with the manual's instruction to inspect for 'broken wires or damaged connectors' in the Alternator Inspection section.",
+    "difficulty_tier": "medium",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "ca4aef6a-3d2a-40d5-ba3d-b6b096abec92"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-002",
+    "observation": "During ground ops, the tailwheel assembly feels stiff and won't freely pivot beyond a few degrees with full rudder deflection. It's fighting me hard during turns, making tight maneuvering impossible and causing a noticeable drag. Looks like the castering mechanism isn't working as designed.",
+    "ground_truth_chunk_id": "48e7a154-09ed-45ee-aa32-fdb65104d4ec",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Landing Gear",
+    "page_reference": "64",
+    "rationale": "The observation mentions a 'bent main gear leg' and 'steel tubing,' directly relating to the passage's description of 'welded high strength steel tubing' for the landing gear legs. It also asks about 'major repair is allowed' and 'call the factory for guidance,' which directly points to the second section of the passage regarding 'No major repair or alterations...are authorized at this time' and contacting Cub Crafters for 'engineering approvals for any major repairs or alterations'.",
+    "difficulty_tier": "medium",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "48e7a154-09ed-45ee-aa32-fdb65104d4ec"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-003",
+    "observation": "Need to replace a cracked wing spar. This looks like a big repair, and I'm not sure if my LSA cert lets me sign off on something this extensive or if it needs to go back to the manufacturer.",
+    "ground_truth_chunk_id": "16dc8f0a-c892-4fe4-a459-c204d43a11b6",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Corrective Maintenance",
+    "page_reference": "10",
+    "rationale": "The observation describes a significant repair ('cracked wing spar', 'big repair', 'extensive') and questions the technician's authorization ('my LSA cert lets me sign off') to perform it, specifically asking if it needs to go to the OEM ('go back to the manufacturer'). This directly aligns with the passage's discussion of what constitutes 'major repairs' and who is authorized to perform 'heavy maintenance, major repairs, or major alterations' on the aircraft.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "16dc8f0a-c892-4fe4-a459-c204d43a11b6"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-004",
+    "observation": "Swapped out the wheel bearings; they were dry as a bone and felt rough turning by hand. Heard a nasty grinding sound every time that wheel spun, like sand was in there or somethin'.",
+    "ground_truth_chunk_id": "ab2666af-715d-4e06-a96b-520f5d7222c7",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Wheel & Brake",
+    "page_reference": "200",
+    "rationale": "",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "ab2666af-715d-4e06-a96b-520f5d7222c7"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-005",
+    "observation": "Customer brought in their light sport plane, says they're using it for flight instruction now. They're unsure if it needs the commercial operations inspection or just a yearly check. Also asked where to find the specific aviation rules for this type of use.",
+    "ground_truth_chunk_id": "798fdf0a-4093-4769-97e6-1a07def4065a",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Corrective Maintenance",
+    "page_reference": "18",
+    "rationale": "The observation mentions a 'light sport plane' (LSA), its use for 'flight instruction' (commercial operations), confusion over 'commercial operations inspection' vs 'yearly check' (100-hour inspection vs annual), and 'specific aviation rules' (14 CFR/FARs), directly linking to multiple definitions in the passage.",
+    "difficulty_tier": "easy",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "798fdf0a-4093-4769-97e6-1a07def4065a"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-006",
+    "observation": "Got a nasty buzz coming from the prop-engine combo, especially noticeable at cruise power. Feels like the whole airframe's shakin' more than usual. Suspect the prop's mounting bolts might be outta spec, or maybe the blade track's off again.",
+    "ground_truth_chunk_id": "45b6d17a-72ec-40ac-b3fe-2045d6201c2a",
+    "ground_truth_fault_code": "Rough running",
+    "manual_source": "SC10000AMM",
+    "section_system": "Propeller",
+    "page_reference": "262",
+    "rationale": "",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "45b6d17a-72ec-40ac-b3fe-2045d6201c2a"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-007",
+    "observation": "During pre-flight, noticed the landing gear strut was weeping fluid, a definite red flag. This issue isn't covered in the current maintenance guidance we're using, which makes me think our service bulletin records might be out of date. Need to check the revision service section for updates ASAP.",
+    "ground_truth_chunk_id": "48bc25b4-9824-4bbb-b102-2e4e0a9fdd3d",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Manual Format & Guidance",
+    "page_reference": "25",
+    "rationale": "The observation expresses a need to understand the manual's format, layout, safety advisories (warnings/cautions/notes), and revision process, which are all explicitly covered in the table of contents of the target passage '5.1 FORMAT & GUIDANCE FOR THE USE OF THIS MANUAL'.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "48bc25b4-9824-4bbb-b102-2e4e0a9fdd3d"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-008",
+    "observation": "The maintenance documentation we have for this bird seems a bit out of date. I need to figure out the process for getting the latest revisions or subscribing for updates from Cub Crafters.",
+    "ground_truth_chunk_id": "a72b2d19-93d1-4118-ac61-89639734fec6",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Manual Format & Guidance",
+    "page_reference": "27",
+    "rationale": "The observation describes a technician's need to obtain current manual revisions, directly aligning with the passage's content on how to receive or request manual updates from Cub Crafters. It uses informal language and avoids direct quotes.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "a72b2d19-93d1-4118-ac61-89639734fec6"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-009",
+    "observation": "Doing the pre-flight check and noticed some fasteners felt a little loose. Need to quickly find the correct tightening values for these, and how to properly use the wrench on them.",
+    "ground_truth_chunk_id": "58266bd0-e779-4819-b0f9-99b888bee9f5",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Specifications & Data",
+    "page_reference": "29",
+    "rationale": "The observation describes a finding of loose fasteners and the need to find correct tightening values and proper wrench usage, which directly points to the 'RECOMMENDED FASTENER TORQUES' section, including 'General Torque Values' and 'Use of Torque Wrenches and Adaptors'.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "58266bd0-e779-4819-b0f9-99b888bee9f5"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-010",
+    "observation": "Inventory is running low on our standard service items like spark plugs and oil filters. Need to find the vendor info for reordering these parts we use up regularly.",
+    "ground_truth_chunk_id": "3caae33a-c767-464c-8bee-929c0a7e5017",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Specifications & Data",
+    "page_reference": "35",
+    "rationale": "The observation directly mentions 'standard service items,' 'spark plugs and oil filters' (examples of consumables), and the need for 'vendor info for reordering these parts we use up regularly,' which strongly aligns with a 'PURCHASE PARTS SOURCE LISTS' for 'Consumable or Frequently Replaced Items'.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "3caae33a-c767-464c-8bee-929c0a7e5017"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-011",
+    "observation": "Heard a weird clunking sound near the main gear on taxi out, then saw that access panel vibrating like crazy. Looks like somethin's not snug down there, it's really rattling around.",
+    "ground_truth_chunk_id": "21410f62-62b8-40d0-9a70-56e7fb32f4cf",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Torque Requirements",
+    "page_reference": "37",
+    "rationale": "The technician is asking about adjusting torque values when tightening a fastener from the head instead of the nut, which directly corresponds to the specific instruction in section 8.3 regarding adding 10% to the torque value in such cases.",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "21410f62-62b8-40d0-9a70-56e7fb32f4cf"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-012",
+    "observation": "Almost had a close call near the prop today. Forgot the master switch was on while moving it by hand, and it could've been bad. Need to pay better attention to basic safety stuff.",
+    "ground_truth_chunk_id": "34de5545-140b-4207-a2c9-0838482671cb",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "General Torque Values",
+    "page_reference": "42",
+    "rationale": "The observation describes a near-miss involving the propeller and an active master switch, directly relating to the passage's warning about leaving switches on and the propeller firing, as well as general carelessness leading to accidents.",
+    "difficulty_tier": "easy",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "34de5545-140b-4207-a2c9-0838482671cb"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-013",
+    "observation": "Customer is asking about the scope of the annual plane service. Gotta verify the required inspection items and procedures.",
+    "ground_truth_chunk_id": "abade48b-39e0-42de-8c3a-294ae32568ab",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Periodic Inspection Requirements",
+    "page_reference": "45",
+    "rationale": "The observation uses informal language ('annual plane service', 'scope', 'verify', 'required inspection items and procedures') to refer to the content of the passage, which details 'PERIODIC AND CONDITION INSPECTION REQUIREMENTS' and lists 'Visual', 'Operational', and 'Functional Inspection' types, as well as 'CONDITION INSPECTION TASKS' and 'PERIODIC INSPECTION TASKS'. The query directly maps to needing information about what inspections are required and what tasks they involve.",
+    "difficulty_tier": "easy",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "abade48b-39e0-42de-8c3a-294ae32568ab"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-014",
+    "observation": "During run-up, saw the fabric near the left wingtip lookin' kinda wavy. When the wind hit it right, it seemed to puff out a little, like it wasn't glued down tight anymore. Heard a soft kinda crinkle sound too, like old paper.",
+    "ground_truth_chunk_id": "9de07571-454f-49b8-a757-9bcfa26b634c",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Periodic Inspection Requirements",
+    "page_reference": "46",
+    "rationale": "The observation describes a technician preparing for an annual inspection, specifically for fabric components, and seeking general guidance on visual checks. This directly aligns with the passage's purpose as a general guide for routine maintenance, covering visual inspections for fabric-covered parts.",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "9de07571-454f-49b8-a757-9bcfa26b634c"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-015",
+    "observation": "Aircraft felt squirrely during the functional ground run. This taildragger is a real handful to control while moving it around, almost got away from me.",
+    "ground_truth_chunk_id": "285555e3-0821-44ab-b9a4-34413219326a",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Periodic Inspection Requirements",
+    "page_reference": "47",
+    "rationale": "The observation describes difficulty controlling a 'taildragger' (informal for tailwheel aircraft) during 'functional ground run' (similar to operational checks and taxiing), which directly points to the specific warning about tailwheel behavior and required familiarity in the passage.",
+    "difficulty_tier": "easy",
+    "observation_type": "operational_anomaly",
+    "ambiguous_alternatives": [
+      "Tail Wheel does not respond to rudder pedal",
+      "Tail Wheel does not Swivel"
+    ],
+    "ground_truth_chunk_ids": [
+      "285555e3-0821-44ab-b9a4-34413219326a"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-016",
+    "observation": "Owner called about his light sport he uses for instruction. He's coming up on the 100-hour mark and wants to know the rules for the inspection, especially if he can stretch it a few hours to get to our shop.",
+    "ground_truth_chunk_id": "1e8fe09b-65f6-43d5-97ec-073b55eef838",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Periodic Inspection Requirements",
+    "page_reference": "49",
+    "rationale": "The observation describes an LSA used commercially ('for instruction') approaching its 100-hour inspection and inquiring about the allowance for exceeding the interval, directly matching the criteria and specific details discussed in the 'PERIODIC INSPECTION TASKS' section regarding 100-hour inspections for commercially operated aircraft.",
+    "difficulty_tier": "easy",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "1e8fe09b-65f6-43d5-97ec-073b55eef838"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-017",
+    "observation": "The big fan up front sounds like it's eating rocks when I cut the power, real clunky. Got a weird burning oil smell too, and it just doesn't feel like it's pulling right on takeoff.",
+    "ground_truth_chunk_id": "46b1daae-da85-4607-a59c-95cd1a988977",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Line Maintenance & Repairs",
+    "page_reference": "51",
+    "rationale": "The observation describes damage to multiple primary structural components (airframe, main gear mounts, wing root) requiring repair, which directly aligns with the passage's focus on 'LINE MAINTENANCE, REPAIRS, AND ALTERATIONS OF PRIMARY STRUCTURES' across various aircraft sections.",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "46b1daae-da85-4607-a59c-95cd1a988977"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-018",
+    "observation": "Customer wants to add an extra fuel tank to the aircraft. I need to check the manual to see if this kind of modification is allowed or if we need special factory approval for it.",
+    "ground_truth_chunk_id": "b0a6c130-3b6d-4ce5-b4ce-c0f5855b96a7",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Fuel System",
+    "page_reference": "74",
+    "rationale": "The observation directly addresses the need to perform a major alteration (adding a fuel tank) and the requirement for engineering approval, which is a central theme of the passage. It specifically asks if such a modification is 'allowed' or needs 'factory approval', directly mapping to the manual's guidance on 'major repair or alterations' and 'engineering approvals' from Cub Crafters.",
+    "difficulty_tier": "easy",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "b0a6c130-3b6d-4ce5-b4ce-c0f5855b96a7"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-019",
+    "observation": "Got a busted EFIS display and thinking about swapping it for a different brand. Need to check if that kind of instrument alteration is even allowed or if I need to get it approved by the factory.",
+    "ground_truth_chunk_id": "afc3db2e-3132-42b2-b055-737c174df531",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Instruments & Avionics",
+    "page_reference": "83",
+    "rationale": "The observation describes a planned 'instrument alteration' ('swapping EFIS for a different brand') and the need for 'approval by the factory', directly aligning with the passage's guidance on 'major repair or alterations' to 'instruments' and contacting 'Cub Crafters' for 'engineering approvals'.",
+    "difficulty_tier": "easy",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "afc3db2e-3132-42b2-b055-737c174df531"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-020",
+    "observation": "Customer reports the transponder isn't displaying any traffic info on its screen. It's supposed to show nearby aircraft, but the display is blank where that data usually appears.",
+    "ground_truth_chunk_id": "065f0f29-a2be-4ce5-ac8d-25b0f4b4a90d",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Instruments & Avionics",
+    "page_reference": "86",
+    "rationale": "The observation specifically mentions the lack of 'traffic info' and 'nearby aircraft' display on the transponder, which are key distinguishing features of the Garmin GTX 330, as it receives 'FAA Traffic Information Services (TIS)' and provides 'local traffic updates' according to the passage.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "065f0f29-a2be-4ce5-ac8d-25b0f4b4a90d"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-021",
+    "observation": "The main instrument panel display is failing to show engine parameters and primary flight data. It's the unit that combines both.",
+    "ground_truth_chunk_id": "37cec733-eebc-45ad-8e5e-e25c754dfdfe",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Instruments & Avionics",
+    "page_reference": "89",
+    "rationale": "The observation describes a malfunction of the 'main instrument panel display' which is a common technician term for the D180 FlightDEK. It specifically mentions the failure to show 'engine parameters and primary flight data,' directly referencing the D180's core function of combining 'EFIS and Engine Monitoring functions into a single instrument.' The phrase 'combines both' further reinforces this unique characteristic of the D180 as described in the passage, making this passage the best match.",
+    "difficulty_tier": "medium",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "37cec733-eebc-45ad-8e5e-e25c754dfdfe"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-022",
+    "observation": "Checked the left wing's landing lamp, it's dead. Also, the anti-collision lights on both wingtips aren't flashing anymore.",
+    "ground_truth_chunk_id": "c943ae09-084b-4add-867f-16d8ff45a625",
+    "ground_truth_fault_code": "Bulb does not light up",
+    "manual_source": "SC10000AMM",
+    "section_system": "Electrical",
+    "page_reference": "99",
+    "rationale": "The observation mentions a landing lamp on the left wing and anti-collision lights on wingtips, which are specific lighting components detailed in the passage. The passage describes these optional lights and refers to a lighting schematic, making it highly relevant for diagnosing issues with these systems.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "c943ae09-084b-4add-867f-16d8ff45a625"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-023",
+    "observation": "When trying to get the aft seat crossbar stowed, that securing pin was seized up in the base connector. Couldn't get the locking tab to rotate, felt like the screw was jammed or bent. Had to really wrestle with it, almost stripped the head trying to free it up.",
+    "ground_truth_chunk_id": "599e4631-dd83-43d4-9703-4cffe531128c",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Electrical",
+    "page_reference": "106",
+    "rationale": "The observation specifically mentions the 'rear seat cross bar', 'locking tab', 'pin assembly', and its 'connector' not releasing, which directly points to the detailed instructions in the passage about disconnecting the cross bar by manipulating the screw, tab, and pin from the seat base connector.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "599e4631-dd83-43d4-9703-4cffe531128c"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-024",
+    "observation": "The rear passenger seat feels really loose and keeps coming out of its mountings. The top straps look like they're routed incorrectly around the airframe tube, and I can't get them to stay tight.",
+    "ground_truth_chunk_id": "ff1dbd8b-c1bd-468b-b5be-47e486808c20",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Electrical",
+    "page_reference": "108",
+    "rationale": "The observation specifically mentions the rear seat being loose and coming out of its mountings, which directly relates to the installation and securing steps described in the passage. The reference to 'top straps' and 'routed incorrectly around the airframe tube' directly points to the instructions on 'proper routing of straps around fuselage tube' and ensuring 'top straps are secure' to hold the cross bar in place.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "ff1dbd8b-c1bd-468b-b5be-47e486808c20"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-025",
+    "observation": "That patch job on the wing looks like it's starting to crinkle up when we hit some chop, and I'm hearin' a new kinda creakin' sound from that area too. Feels kinda spongy when I lean on it now.",
+    "ground_truth_chunk_id": "b424bcf4-174b-4a5f-9f4c-4fcb74f9dffd",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Structural Repairs",
+    "page_reference": "109",
+    "rationale": "The observation describes a finding of deformation on a primary structural component (wing skin) that indicates a need for a significant repair, directly aligning with the manual section on 'STRUCTURAL REPAIRS'.",
+    "difficulty_tier": "hard",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "b424bcf4-174b-4a5f-9f4c-4fcb74f9dffd"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-026",
+    "observation": "New to working on this light sport aircraft model. I need to find the correct manuals and general guidance for its upkeep, repairs, or any alterations. What documents cover this?",
+    "ground_truth_chunk_id": "58e5f17b-6033-4793-b516-4532a29b30c9",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "General",
+    "page_reference": "5",
+    "rationale": "The technician is explicitly asking for a list of manuals and general guidance regarding maintenance, repairs, and alterations for a light sport aircraft. This directly aligns with the stated purpose of the passage and the list of manuals provided within it, making it the best match.",
+    "difficulty_tier": "easy",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "58e5f17b-6033-4793-b516-4532a29b30c9"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-027",
+    "observation": "Customer asking if this WT9 Dynamic is approved for night flights. Also, noticed the propeller looks different than what I recall for a plane of this type.",
+    "ground_truth_chunk_id": "9f95534b-998f-4d7c-afcc-283c2e916e11",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "General",
+    "page_reference": "7",
+    "rationale": "The observation questions operational limits (VFR day operation only) and implies a need to verify propeller specifications or type, both of which are detailed in this aircraft classification passage.",
+    "difficulty_tier": "easy",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "9f95534b-998f-4d7c-afcc-283c2e916e11"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-028",
+    "observation": "I was looking for a replacement part for the landing gear in this manual, but couldn't find any actual part numbers listed anywhere. Is this the wrong manual for ordering parts?",
+    "ground_truth_chunk_id": "4e5453d5-40c3-4a1b-bd92-e2f065d7c954",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "General",
+    "page_reference": "11",
+    "rationale": "The technician is expressing confusion and frustration because the manual does not contain part numbers, directly matching the statement in the source passage: 'This Maintenance Manual does not reflect part numbers and cannot be used for ordering replacement parts. Spares and replacement parts should be ordered using the Illustrated Parts Catalogue.'",
+    "difficulty_tier": "easy",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "4e5453d5-40c3-4a1b-bd92-e2f065d7c954"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-029",
+    "observation": "Engine's running rough after the last service, especially noticeable during ground run-up \u2013 getting some weird vibrations and a slight drop in RPM at higher power settings. Suspect whoever did the last inspection didn't properly follow the operating procedure for the fuel system check, or maybe they just didn't grasp the manual's specifics.",
+    "ground_truth_chunk_id": "cfa4823a-cab8-4155-ba0d-301701e15c44",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "General",
+    "page_reference": "13",
+    "rationale": "The observation directly addresses two key points in the passage: the necessity of consulting the manual before maintenance and the requirement for qualified personnel to perform work. The informal language and specific scenario make this passage the most relevant match without copying exact phrases.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "cfa4823a-cab8-4155-ba0d-301701e15c44"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-030",
+    "observation": "Got a real bad whistle up front when we hit cruise, sounds like wind sneakin' in. Can even feel a cold draft along the top edge of the plexiglass. Somethin's loose or not sealed right up there.",
+    "ground_truth_chunk_id": "d18e38f4-e0d7-4152-9d4e-6c04e1a11888",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Windows",
+    "page_reference": "606",
+    "rationale": "The observation describes a loose 'front window' (windshield) and mentions 'attachment layers coming apart,' which directly points to the 'layered assembly method for attaching a windshield to a canopy frame' detailed in the passage.",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "d18e38f4-e0d7-4152-9d4e-6c04e1a11888"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-031",
+    "observation": "Noticed a small crack near the rear fuselage skin panel. It's just forward of the horizontal stabilizer attachment point.",
+    "ground_truth_chunk_id": "192d1823-8f39-41df-9a90-404293cf1251",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "General",
+    "page_reference": "19",
+    "rationale": "The observation describes a structural issue (crack in fuselage skin, near stabilizer) that directly maps to the 'FUSELAGE' and 'STABILIZERS' sections listed under the 'AIRFRAME' heading in the provided table of contents. The informal language and specific components make this passage the most relevant starting point for a technician seeking repair or inspection procedures.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "192d1823-8f39-41df-9a90-404293cf1251"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-032",
+    "observation": "Tried to verify the torque value for the main landing gear bolts, but the associated diagram on page 55 looked off. There was no solid bar on the margin to indicate a change, yet the part numbers didn't match my last work order. Ended up cross-referencing with the revision log to make sure I wasn't using outdated info.",
+    "ground_truth_chunk_id": "d96c1c6a-6bd0-4eb8-b32a-9b74cd504981",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "General",
+    "page_reference": "43",
+    "rationale": "The observation directly questions the presence and absence of various revision markings (bars, arrows, unmarked text), which is precisely what section '2. MARKED OF REVISIONS' explains.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "d96c1c6a-6bd0-4eb8-b32a-9b74cd504981"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-033",
+    "observation": "Got a plane coming in for its 100-hour. Need to figure out which components are due for replacement or a mandatory inspection based on their service life.",
+    "ground_truth_chunk_id": "8b835194-1352-4dce-b9c9-bd8a59778b5c",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "General",
+    "page_reference": "51",
+    "rationale": "The observation directly queries about 'replacement' and 'mandatory inspection based on service life' related to a '100-hour' (scheduled maintenance), which are key themes of the Airworthiness Limitations chapter, specifically mentioning 'maximum intervals for replacement and/or maintenance requirements' and 'life limits'.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "8b835194-1352-4dce-b9c9-bd8a59778b5c"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-034",
+    "observation": "Got a question about the airframe's overall lifespan. Does the main structure have a specific retirement limit, or is it condition-based?",
+    "ground_truth_chunk_id": "a16e87aa-cbaf-4d6b-8201-90eafa6d5930",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "General",
+    "page_reference": "52",
+    "rationale": "The observation directly queries the 'lifespan' or 'retirement limit' of the 'main structure' (airframe), asking if it's 'condition-based'. This strongly aligns with the passage's statement that 'The life of the aircraft structures is established to be on conditions', making it the best match for information regarding the overall structural life rather than specific component schedules.",
+    "difficulty_tier": "easy",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "a16e87aa-cbaf-4d6b-8201-90eafa6d5930"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-035",
+    "observation": "Found some paint flaking on the wingtip and a small ding on the leading edge. Gotta check the procedures for surface restoration and minor structural fixes before we sign off on this bird.",
+    "ground_truth_chunk_id": "efad5c96-8fd6-4644-8e16-c5ff70f2d205",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Panels & Enclosures",
+    "page_reference": "548",
+    "rationale": "The observation mentions 'paint flaking' (Exterior Finish Repair, Painting), 'ding on the leading edge' (could involve Repair Preparation or Repairs of Metal Parts), and 'surface restoration' and 'minor structural fixes', which are high-level categories covered by the various repair types listed in the CONTENTS section (e.g., Repair Classes, Repairs of Metal Parts, Exterior Finish Repair). This broad but specific need for various repair procedures makes the CONTENTS page, which lists these sections, the best match.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "efad5c96-8fd6-4644-8e16-c5ff70f2d205"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-036",
+    "observation": "Pulled the old exhaust manifold; it was totally toast, rendering it unusable for its purpose. Heavy pitting and material breakdown from years of heat and moisture attack made it look like Swiss cheese, sounded like a tractor.",
+    "ground_truth_chunk_id": "1827b9e6-86e7-446d-baad-b713adfe4039",
+    "ground_truth_fault_code": "The exhaust system makes too much noise",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Time Limits & Maintenance Checks",
+    "page_reference": "55",
+    "rationale": "The observation describes a visual finding ('reddish-brown flakes', 'metal getting eaten away') that points to the definition of 'CORROSION' (pitting, surface breakdown due to chemical attack) and implies the component's 'CONDITION' and potential to be 'DAMAGED' (unusable for its intended purpose).",
+    "difficulty_tier": "medium",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "1827b9e6-86e7-446d-baad-b713adfe4039"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-037",
+    "observation": "Pulled the old fan off the front. That thing was all chewed up, had a nasty split runnin' right down the middle of one of the choppers.",
+    "ground_truth_chunk_id": "ccb76c74-9c99-46b4-975a-f2b3ddd0f6fe",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Propeller",
+    "page_reference": "262",
+    "rationale": "",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "ccb76c74-9c99-46b4-975a-f2b3ddd0f6fe"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-038",
+    "observation": "Customer's confused about when the next big inspection is due on their WT9; they haven't put many hours on it this year, but it's been a while since the last one. Need to figure out if it's based on flight time or just the calendar.",
+    "ground_truth_chunk_id": "1d0057f2-0d47-43b2-a50c-15063278fd08",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Time Limits & Maintenance Checks",
+    "page_reference": "59",
+    "rationale": "The observation describes owner confusion regarding inspection intervals (flight hours vs. calendar time) for a WT9, directly aligning with the passage's discussion of 100-hour/annual inspections and the 'whichever comes first' rule for low-usage aircraft.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "1d0057f2-0d47-43b2-a50c-15063278fd08"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-039",
+    "observation": "Pulled the old oil filter and cut it open; found a significant amount of metal flake and some larger chunks embedded in the filter media. That's a bad sign, so we're draining the oil pan to check the magnetic plug for more debris before we put a new filter on.",
+    "ground_truth_chunk_id": "c9b3e608-c9f2-4485-95e9-dcf60740442f",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Servicing",
+    "page_reference": "169",
+    "rationale": "The observation describes inspecting the old oil filter and the magnetic drain plug for metallic contamination, directly aligning with steps (j) and (k) of the provided passage regarding oil filter and magnetic plug inspection during maintenance.",
+    "difficulty_tier": "medium",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "c9b3e608-c9f2-4485-95e9-dcf60740442f"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-040",
+    "observation": "Engine temp gauge shot way up during the ground run, then I smelled that sweet kinda stink from the bay. Popped the cowling and saw a misty haze, looks like we're low on juice.",
+    "ground_truth_chunk_id": "32d3953e-8fbb-4fbf-8c86-f40adfae3e90",
+    "ground_truth_fault_code": "High coolant temperature indication",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Engine Air & Cooling",
+    "page_reference": "711",
+    "rationale": "The observation specifically mentions the interaction and connection between the 'overflow bottle' and 'expansion tank' (main coolant reservoir), which is a key detail described in this passage: 'Overflow bottle (2) is attached at firewall and connected by a hose with the expansion tank (1).'",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "32d3953e-8fbb-4fbf-8c86-f40adfae3e90"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-041",
+    "observation": "Owner is asking if this new inspection task from the factory is a mandatory airworthiness item or just a recommendation for improved operation. Need to check the bulletin type.",
+    "ground_truth_chunk_id": "df8840ef-3f19-4b82-8b1c-9471e44d295e",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Time Limits & Maintenance Checks",
+    "page_reference": "62",
+    "rationale": "The observation directly queries the distinction between mandatory and recommended actions from the manufacturer (factory alert/bulletin), which is the primary classification described in the passage. It uses informal language and avoids direct quotes, focusing on the core concept of different service bulletin types and their compliance implications for airworthiness versus operational improvement.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "df8840ef-3f19-4b82-8b1c-9471e44d295e"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-042",
+    "observation": "Side window on the canopy looks a bit off. There's a visible space along the edge where it meets the fuselage, like it's not quite following the aircraft's curve.",
+    "ground_truth_chunk_id": "875fa153-3663-4879-a96a-90a3d73f2627",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Windows",
+    "page_reference": "612",
+    "rationale": "The observation describes specific issues with a 'side window on the canopy' having a 'visible space along the edge' and not 'following the aircraft's curve,' directly mapping to the passage's concerns about window alignment, contour matching the fuselage, and gaps that need filling/securing.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "875fa153-3663-4879-a96a-90a3d73f2627"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-043",
+    "observation": "Left flap felt real sloppy durin' pre-flight, like somethin's loose in the hinge area. Heard a weird rattle when I gave it a good wiggle. Gotta check the pins and nuts, feels like it's gonna fall off.",
+    "ground_truth_chunk_id": "92f1b4a2-8780-4c9a-8ae4-d69e6f9c109b",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Flight Controls",
+    "page_reference": "169",
+    "rationale": "",
+    "difficulty_tier": "hard",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "92f1b4a2-8780-4c9a-8ae4-d69e6f9c109b"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-044",
+    "observation": "Saw a puddle of red stuff under the wing, and when I poked the hydraulic hose going to the flap actuator, it was all crusty and leaking bad. That old line's gotta go, it's squirting fluid everywhere.",
+    "ground_truth_chunk_id": "5c0aa7c7-cb44-4ecd-b2a9-7911be971da8",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Time Limits & Maintenance Checks",
+    "page_reference": "68",
+    "rationale": "The observation describes general inspection findings (wear on a movable part, issue with a fluid line) during a 'periodic exam'. The provided passage details general inspection guidelines for 'Movable parts' and 'Fluid lines and hoses' under 'PERIODIC INSPECTIONS', making it a strong match for a technician needing to consult general inspection criteria for such varied issues.",
+    "difficulty_tier": "hard",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "5c0aa7c7-cb44-4ecd-b2a9-7911be971da8"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-045",
+    "observation": "The hobbs meter is nearing the 100-hour mark since the last routine service. I need to pull up the maintenance schedule to see what's due next for this LSA.",
+    "ground_truth_chunk_id": "ea03ec36-ec88-4e0b-aef4-2c6fc35d24f6",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Time Limits & Maintenance Checks",
+    "page_reference": "69",
+    "rationale": "The observation mentions a specific interval (100 hours) and the need to consult a 'maintenance schedule' for an 'LSA', directly pointing to the 'SCHEDULED INSPECTION PROGRAM' and its intervals for the WT9 Dynamic LSA.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "ea03ec36-ec88-4e0b-aef4-2c6fc35d24f6"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-046",
+    "observation": "Rudder pedals felt all mushy, like there was no connection when I pushed 'em. Had to really stomp to get any kinda steerin' on the ground, almost ran off the taxiway. Pulled the inspection panel and found the dang cable all frayed out, ready to snap.",
+    "ground_truth_chunk_id": "f456ac86-7177-4cd2-abc6-b4ac192c31cf",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Equipment & Furnishings",
+    "page_reference": "311",
+    "rationale": "The observation describes a specific issue with a rudder pedal's 'play' and 'linkage' components, implying a need to inspect or replace parts of the assembly. This directly maps to the manual section titled 'Control of Pedals Removal / Installation' and the diagram showing an 'exploded view of an aircraft control cable assembly with a detailed parts list', as it suggests troubleshooting or working on the pedal components.",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "f456ac86-7177-4cd2-abc6-b4ac192c31cf"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-047",
+    "observation": "Noticed a retaining washer's tabs broke right off, causing some gouging nearby. Looks like someone used a sharp tool to bend them during assembly.",
+    "ground_truth_chunk_id": "2c3fd64d-bd8a-4226-b16a-b6b3bad5d2a1",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Standard Practices - Airframe",
+    "page_reference": "208",
+    "rationale": "The observation describes specific damage (tabs broke off, gouging) and infers the cause (sharp tool used to bend them), directly mapping to the passage's warnings about sharp tools causing tab failure and extensive damage.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "2c3fd64d-bd8a-4226-b16a-b6b3bad5d2a1"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-048",
+    "observation": "That left main strut was leaking fluid everywhere, made a nasty puddle when we pulled it in. Felt spongy as hell on the last landing, kinda thumped hard. Swapped out the whole damn thing, the seals were totally blown.",
+    "ground_truth_chunk_id": "4800e409-1e87-4e42-a353-95ce62d47278",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Time Limits & Maintenance Checks",
+    "page_reference": "83",
+    "rationale": "The observation describes an incident (bird strike) that could cause damage, directly leading to the need for unscheduled maintenance checks as outlined in the general section of the manual.",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "4800e409-1e87-4e42-a353-95ce62d47278"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-049",
+    "observation": "Pilot reported a heavy arrival on the last flight, felt like the gear took a significant jolt. We need to inspect for any airframe stress.",
+    "ground_truth_chunk_id": "8418bf1a-d1c5-4617-9534-c9b49aaf810e",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Time Limits & Maintenance Checks",
+    "page_reference": "84",
+    "rationale": "The observation describes a 'heavy arrival' and a 'significant jolt' to the gear, which are informal ways to describe a hard landing event. The need to 'inspect for any airframe stress' directly points to the requirement for the 'HARD LANDING CHECKS' section, which is an unscheduled maintenance task for such events.",
+    "difficulty_tier": "easy",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "8418bf1a-d1c5-4617-9534-c9b49aaf810e"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-050",
+    "observation": "Pilot reports the elevator feels unusually heavy and sticky when moving the stick. I noticed some slop and a grindy feel when inspecting the control path near the central tunnel.",
+    "ground_truth_chunk_id": "54e6ed72-d525-49e1-b50b-34ac3594bd4b",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Equipment & Furnishings",
+    "page_reference": "317",
+    "rationale": "The observation describes issues with elevator control feel (heavy, sticky, grindy) and specific findings during an inspection (slop, control path near central tunnel). This strongly points to the mechanical description of the elevator control system, including its rods, levers, and bearings located in the central tunnel, which are detailed in the provided passage.",
+    "difficulty_tier": "medium",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "54e6ed72-d525-49e1-b50b-34ac3594bd4b"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-051",
+    "observation": "That tail wheel was all over the place, like a wet noodle. Found the steering spring snapped clean off, just dangling there. Swapped that sucker out, now it tracks straight again.",
+    "ground_truth_chunk_id": "3f6c4d25-bb94-4532-b5cf-71e856fa847f",
+    "ground_truth_fault_code": "Tail Wheel does not respond to rudder pedal",
+    "manual_source": "SC10000AMM",
+    "section_system": "Empennage",
+    "page_reference": "151",
+    "rationale": "The observation describes a damaged hinge pin on the rudder, which necessitates the removal of the rudder from the tail. The passage details the steps for rudder removal, including disconnecting hinge pins, cables, springs, and wiring, making it the most relevant procedure for this finding.",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "3f6c4d25-bb94-4532-b5cf-71e856fa847f"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-052",
+    "observation": "During pre-flight, the yoke felt unusually stiff when trying to command roll, almost like something was binding up. The plane wanted to dutch roll on takeoff instead of banking smoothly, making it a real fight to keep wings level.",
+    "ground_truth_chunk_id": "ac2783f5-581f-4bb0-9b22-ebd0ee547ffc",
+    "ground_truth_fault_code": "Excessive resistance to movement of control sticks",
+    "manual_source": "SC10000AMM",
+    "section_system": "Wings",
+    "page_reference": "144",
+    "rationale": "The observation mentions loose aileron controls and rubbing near the wing root, directly pointing to checking aileron cable tension and potential rubbing issues as described in point (v). The mention of 'access panels are secured' hints at the reinstallation steps in (w) and (x). The informal language and symptom description match technician reporting style.",
+    "difficulty_tier": "medium",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "ac2783f5-581f-4bb0-9b22-ebd0ee547ffc"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-053",
+    "observation": "Pilot reports no XM weather showing up on his Garmin 560 display. Subscription appears to be current, but he's not getting any data.",
+    "ground_truth_chunk_id": "3d26678c-4953-407f-86f1-3a6f6322c062",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Instruments & Avionics",
+    "page_reference": "88",
+    "rationale": "The observation mentions a specific Garmin model (560) and a problem with XM weather, both of which are directly discussed in the passage, particularly the availability of XM WX Satellite weather for the 560 with a paid subscription.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "3d26678c-4953-407f-86f1-3a6f6322c062"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-054",
+    "observation": "Found significant damage to the main wing structure. This looks like a big fix, and I'm unsure about the approval process for such extensive work.",
+    "ground_truth_chunk_id": "7711e115-01eb-4be6-b0a5-5ef57ed3b39a",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Electrical",
+    "page_reference": "270",
+    "rationale": "The observation describes a significant structural issue ('significant damage to the main wing structure', 'big fix') that would likely constitute a 'major repair or alteration' and explicitly asks about the 'approval process', directly leading to the manual section on obtaining 'engineering approvals' from Cub Crafters for such work.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "7711e115-01eb-4be6-b0a5-5ef57ed3b39a"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-055",
+    "observation": "Pilot reports the Garmin comm's display is super dim, can't make out the active frequency when flying in direct sunlight. Makes it tough to confirm what's tuned.",
+    "ground_truth_chunk_id": "9cb02c5f-283f-486b-a4ed-7fa4861b2b8e",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Instruments & Avionics",
+    "page_reference": "84",
+    "rationale": "The observation directly references a common operational issue with a radio display ('super dim', 'can't make out... in direct sunlight') that specifically relates to a feature mentioned in the passage for the Garmin SL40 COM: 'direct sunlight-readable alphanumeric display'. This makes the passage highly relevant for troubleshooting this symptom.",
+    "difficulty_tier": "easy",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "9cb02c5f-283f-486b-a4ed-7fa4861b2b8e"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-056",
+    "observation": "After that rough landing yesterday, did a quick eyeball on the main gear. The strut's lookin' a bit off-kilter, clearly not fulfillin' its design purpose. Might be some internal wear from the impact.",
+    "ground_truth_chunk_id": "02fdbf80-26d0-4788-839d-d519f3e5f070",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Time Limits & Maintenance Checks",
+    "page_reference": "57",
+    "rationale": "",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "02fdbf80-26d0-4788-839d-d519f3e5f070"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-057",
+    "observation": "The old carb was spitting fuel like crazy, smelled rich as heck and the engine was coughing bad, losing power. Had to pull it and send it to the factory guys; ain't nobody else got the parts or know-how to properly fix those things.",
+    "ground_truth_chunk_id": "c1bfb865-9e49-4f60-a756-32f956c419bd",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Corrective Maintenance",
+    "page_reference": "18",
+    "rationale": "The technician is questioning the classification of a repair (major vs. minor), which are key definitions provided in the passage, along with guidance on what constitutes each.",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "c1bfb865-9e49-4f60-a756-32f956c419bd"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-058",
+    "observation": "Was working on the batt terminal, heard a quick snap, then saw smoke rising from the wiring harness near the main bus bar. Smelled like burnt plastic, and now the avionics ain't powering up.",
+    "ground_truth_chunk_id": "868f3a96-7ac0-4242-933e-b9f044351b82",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "General Torque Values",
+    "page_reference": "42",
+    "rationale": "The observation describes a specific electrical anomaly (arcing from the battery) encountered during electrical work (avionics wiring), prompting a thought about general electrical safety. This directly points to the sections discussing disconnecting the battery during electrical work to prevent short circuits and fires, and also the flammability of hydrogen gas emitted by batteries, both of which are critical electrical safety considerations in the passage.",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "868f3a96-7ac0-4242-933e-b9f044351b82"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-059",
+    "observation": "Pulled the main landing gear strut. That thing was weeping fluid somethin' fierce, smelled like old oil burnin' on the brakes. The chrome was all scored up too, no wonder it wouldn't hold pressure.",
+    "ground_truth_chunk_id": "43b2fdbd-144e-4777-ab9e-547f596d2268",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Periodic Inspection Requirements",
+    "page_reference": "46",
+    "rationale": "The observation directly mentions 'fabric' and describes issues like looseness ('security'), fraying ('wear'), and an oily stain ('fluid saturation'), all of which are primary inspection criteria for fabric-covered parts in section (B).",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "43b2fdbd-144e-4777-ab9e-547f596d2268"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-060",
+    "observation": "That main gear feels real squishy when I taxied, like the plane's sittin' too low. Looked underneath and those rubber bands holding it up are all frayed and stretched out, seen a few snapped ones too. Gotta replace those shock cords.",
+    "ground_truth_chunk_id": "019476b7-8323-48a2-98e2-2f9cf0872872",
+    "ground_truth_fault_code": "Landing Gear Sags",
+    "manual_source": "SC10000AMM",
+    "section_system": "Landing Gear",
+    "page_reference": "180",
+    "rationale": "The observation directly points to the condition of the shock cords (bungees) on the landing gear, indicating wear and potential need for replacement, which is covered under the inspection and replacement steps of the Bungee Assembly section.",
+    "difficulty_tier": "hard",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "019476b7-8323-48a2-98e2-2f9cf0872872"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-061",
+    "observation": "Got a weird whistling sound coming from the starboard wing when we hit cruise, sounds like it's right around the trim component. Also noticed some odd vibration near the inspection point for the leading edge. Need to check if that access hatch is fully secured or if something's come loose.",
+    "ground_truth_chunk_id": "7a4186ef-7978-4584-b64c-d378b4177e50",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Periodic Inspection Requirements",
+    "page_reference": "49",
+    "rationale": "The observation describes a loose access panel on the wing and mentions trim, directly correlating to 'INSPECTION COVER' and 'WING TRIM' items listed in the passage, which are locations for periodic inspection.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "7a4186ef-7978-4584-b64c-d378b4177e50"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-062",
+    "observation": "Found a nasty crack running clean through the main wing support beam, right near the fuselage attachment point. That ain't no quick fix, gotta get the factory involved for this kinda structural damage. Looks like we're gonna need a big-time fix, not just a simple swap.",
+    "ground_truth_chunk_id": "52cdd6d3-a64a-4585-946c-b97dbd56b801",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Line Maintenance & Repairs",
+    "page_reference": "53",
+    "rationale": "The observation describes a technician needing guidance on a 'major modification' (similar to 'major alteration') and specifically asks about the 'process for getting manufacturer approval' (similar to 'engineering approvals'), which directly aligns with the core content of the passage about unauthorized major repairs/alterations and how to obtain approval.",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "52cdd6d3-a64a-4585-946c-b97dbd56b801"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-063",
+    "observation": "Had to call the boss on this one, found a main longeron tube in the fuselage looking all rusty and flaky under the paint. That thing was getting paper thin, no way I could just patch it up. Had to pull the whole section out and wait for a new piece to get welded in.",
+    "ground_truth_chunk_id": "35a02782-9b1d-4d5c-af2a-692de9fd0646",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Fuselage",
+    "page_reference": "56",
+    "rationale": "The observation mentions a 'structural tube' and 'powder coat' damage leading to 'corrosion', directly matching the description of the fuselage structure (steel tubing, powder coated, truss) and implying a need to consult the manual for repair guidance, which the passage addresses by stating limitations on major repairs and alterations.",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "35a02782-9b1d-4d5c-af2a-692de9fd0646"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-064",
+    "observation": "Found a significant crack on the main wing spar. I need to understand the procedure for undertaking a structural repair of this size.",
+    "ground_truth_chunk_id": "d8875774-d2fd-4cbf-af76-1b5968ef96bd",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Structural Repairs",
+    "page_reference": "110",
+    "rationale": "The observation describes a need to perform a significant structural repair ('significant crack on the main wing spar', 'structural repair of this size'), which directly relates to the passage's discussion of 'major repair structural repairs' and the process for obtaining 'engineering approvals' for them.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "d8875774-d2fd-4cbf-af76-1b5968ef96bd"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-065",
+    "observation": "Topcoat finish is uneven, and the paint feels a bit off after baking. Suspect issues with application pressure or the curing process.",
+    "ground_truth_chunk_id": "d1678ad1-0397-4a77-8b28-cae33a2d3c32",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Landing Gear",
+    "page_reference": "112",
+    "rationale": "The observation points to problems with the final paint layer's quality ('topcoat finish is uneven', 'paint feels a bit off'), specifically mentioning 'application pressure' (HVLP gun pressure 30-50 psi) and 'curing process' (baking at 120\u00b0F for 30 minutes or air drying at 70\u00b0F for 8 hours), which are detailed in the '2.2 Painting' section of the passage.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "d1678ad1-0397-4a77-8b28-cae33a2d3c32"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-066",
+    "observation": "Found a real mess under the wing, like a puddle of that red stuff, stunk somethin' fierce. The old hydraulic line for the flaps was just pourin' out, gotta swap it for a new one. That thing was toast.",
+    "ground_truth_chunk_id": "62d8444e-9ac0-4a0a-aadf-53b023dbcb12",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Landing Gear",
+    "page_reference": "113",
+    "rationale": "The observation describes a need for minor repairs or part replacement, which directly aligns with the scope of 'LINE MAINTENANCE, REPAIRS, AND ALTERATIONS' covered in the passage.",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "62d8444e-9ac0-4a0a-aadf-53b023dbcb12"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-067",
+    "observation": "Had to pull the exhaust manifold off the right engine; that sucker was cracked wide open at the flange, spewing hot gases and making a racket. No wonder the pilot reported a weird cabin smell. Swapped in a fresh component, job done.",
+    "ground_truth_chunk_id": "6107e14c-7aff-43cb-bf7d-cedab7ba2ae3",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Landing Gear",
+    "page_reference": "115",
+    "rationale": "The observation describes a need for either a repair (patch) or a replacement of a component, directly aligning with the primary topics (Repairs and Removal & Replacement of Components) covered within the 'LINE MAINTENANCE, REPAIRS, AND ALTERATIONS' section.",
+    "difficulty_tier": "medium",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "6107e14c-7aff-43cb-bf7d-cedab7ba2ae3"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-068",
+    "observation": "Got a question from the owner about doing some basic upkeep tasks. Need to confirm what minor work they're legally allowed to handle on their plane without needing a certified mechanic.",
+    "ground_truth_chunk_id": "d305fe70-e9cc-4a36-9719-6988464c2b36",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Maintenance General",
+    "page_reference": "117",
+    "rationale": "The observation describes a technician needing to clarify what maintenance tasks an owner is authorized to perform, directly matching the manual section on pilot/owner authorization for line maintenance.",
+    "difficulty_tier": "easy",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "d305fe70-e9cc-4a36-9719-6988464c2b36"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-069",
+    "observation": "After they swapped out that old box in the back, the tail felt super heavy during taxi, like it wanted to drag the ground. Had to put in way too much forward trim just to keep the nose down on takeoff, something ain't right with the balance.",
+    "ground_truth_chunk_id": "3d579c82-c212-4e14-a750-caec1162af3e",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Leveling & Weighing",
+    "page_reference": "117",
+    "rationale": "",
+    "difficulty_tier": "hard",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "3d579c82-c212-4e14-a750-caec1162af3e"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-070",
+    "observation": "Had a pilot-owner call asking about signing off a basic oil change. He wanted to know what maintenance he's allowed to perform on his LSA.",
+    "ground_truth_chunk_id": "e31c82be-e4a6-43b0-8ebb-ab565368e2e3",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Maintenance General",
+    "page_reference": "122",
+    "rationale": "The observation describes a pilot/owner inquiring about their authorization to perform and sign off on maintenance tasks, directly aligning with the passage's topic of FAA authorization for pilot/owner maintenance.",
+    "difficulty_tier": "easy",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "e31c82be-e4a6-43b0-8ebb-ab565368e2e3"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-071",
+    "observation": "Engine's got about 35 hours on the Hobbs. Need to confirm the correct oil spec to use for the next oil change, now that it's out of initial break-in.",
+    "ground_truth_chunk_id": "4a6f2a59-2f95-4141-9881-70da5f4d94e4",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Maintenance General",
+    "page_reference": "125",
+    "rationale": "The observation explicitly mentions engine hours (35, past 25) and asks for the correct oil specification after the 'initial break-in' period, directly aligning with the CAUTION regarding oil type post-break-in and the NOTE about oil during the first 25 hours.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "4a6f2a59-2f95-4141-9881-70da5f4d94e4"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-072",
+    "observation": "Got a persistent fuel leak near the tank. Looks like a hose or fitting is compromised and needs to be swapped out.",
+    "ground_truth_chunk_id": "cb6bad03-c7a1-4b1f-95f5-de01feb17df4",
+    "ground_truth_fault_code": "Leak in Fuel Line",
+    "manual_source": "SC10000AMM",
+    "section_system": "Component Removal & Replacement",
+    "page_reference": "129",
+    "rationale": "The observation describes a fuel system issue (leak) requiring the removal and replacement of a component (hose or fitting), which directly points to the 'FUEL SYSTEM' (6.3.15) or 'HOSES AND LINES' (6.3.21) subsections within the 'REMOVAL & REPLACEMENT OF COMPONENTS' section.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "cb6bad03-c7a1-4b1f-95f5-de01feb17df4"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-073",
+    "observation": "Brakes feel real mushy, like they ain't grabbin' good. Heard a nasty grindin' sound comin' from the gear on touchdown. Pretty sure those brake pads are completely shot.",
+    "ground_truth_chunk_id": "eec4213e-1059-40e7-8240-2ed899540ed8",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "General R&R Procedures",
+    "page_reference": "131",
+    "rationale": "The observation describes a technician performing a component replacement and seeking guidance on the correct logging procedure, which is a primary focus of section 6.3.1 regarding recording information in the aircraft maintenance log after component replacement or overhaul.",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "eec4213e-1059-40e7-8240-2ed899540ed8"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-074",
+    "observation": "Noticed some skin buckling on the main airframe behind the wing attachment point during the pre-flight. Looks like it might need a closer look.",
+    "ground_truth_chunk_id": "6749901a-fffd-489a-b8f7-55740c0e0494",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Fuselage",
+    "page_reference": "137",
+    "rationale": "The observation describes a physical finding (skin buckling on the main airframe) that specifically points to damage on the fuselage, requiring inspection and potential repair. This aligns directly with the 'FUSELAGE', 'INSPECTION', and 'REPAIR' headings in the passage.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "6749901a-fffd-489a-b8f7-55740c0e0494"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-075",
+    "observation": "During pre-flight, noticed the aircraft's left wing looked like it had a different dihedral angle compared to the right. Also, a couple of vortex generators are missing from the top surface.",
+    "ground_truth_chunk_id": "5382f4d0-2ab3-46f9-b02c-e6e6a78aa6e3",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Wings",
+    "page_reference": "139",
+    "rationale": "The observation specifically mentions 'dihedral angle' and 'vortex generators', both of which are explicit subsections within the '6.3.4 WINGS' passage, making it a very strong and precise match for diagnostic retrieval.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "5382f4d0-2ab3-46f9-b02c-e6e6a78aa6e3"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-076",
+    "observation": "The main plane's got a bit too much play where it connects to the body, feels kinda loose when you push on it. Looks like some of the pins are worn thin and the holes are ovaled out, definitely not right.",
+    "ground_truth_chunk_id": "6a1ed582-6ae8-40b0-b4fd-d1b4a09972eb",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Wings",
+    "page_reference": "140",
+    "rationale": "The observation describes issues with wing attachment (pins, airframe connections) and supporting structures (brace points) during reassembly, directly mapping to a 'Servicing' section detailing 'Wing Installation' and its 'attachment points and hardware for a wing and its supporting lift struts'.",
+    "difficulty_tier": "hard",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "6a1ed582-6ae8-40b0-b4fd-d1b4a09972eb"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-077",
+    "observation": "Just swapped the aft strut's adjusting fork on the port wing. We couldn't get the wing's twist right; had to expose way too many threads, pushing past the fifteen-thread limit to even get close. The old part was completely seized and worn out.",
+    "ground_truth_chunk_id": "4f0b5adc-993d-4ce4-a0f2-1cbf8b2b0669",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Wings",
+    "page_reference": "146",
+    "rationale": "The observation directly refers to checking 'wing's trailing edge angle' and 'twist' (washout), using a 'spirit level tool' (level and straightedge combination), and adjusting the 'lower rear strut' until the 'bubble isn't centered', which are all key elements and actions described in the 'WASHOUT ANGLE' section of the passage. The informal language and specific details make it a strong match without copying.",
+    "difficulty_tier": "medium",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "4f0b5adc-993d-4ce4-a0f2-1cbf8b2b0669"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-078",
+    "observation": "During pre-flight, I noticed a couple of the small aero tabs were missing from the top of the left wing. One other felt a bit loose and might need attention.",
+    "ground_truth_chunk_id": "9b25e858-5de9-448d-92ec-6d9a5609fbe4",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Wings",
+    "page_reference": "147",
+    "rationale": "The observation directly addresses missing 'aero tabs' (informal for vortex generators) and potential issues with their attachment, which is the primary subject of the provided passage regarding missing VGs and reattachment procedures.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "9b25e858-5de9-448d-92ec-6d9a5609fbe4"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-079",
+    "observation": "Just replaced the aft bracing wires. One of 'em was seriously frayed, almost snapped, and the whole empennage felt kinda wobbly during the pre-flight check. Heard a faint 'twang' sound last time it landed, too.",
+    "ground_truth_chunk_id": "d5fc26b7-8d78-4b51-bd7d-0ab3abd7b351",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Empennage",
+    "page_reference": "149",
+    "rationale": "The observation describes issues with 'aft flight controls' (tail control surfaces), 'horizontal stabilizer flap' (elevator), and 'rear support cables' (tail brace wires) needing 'tension' or to be 're-secured' (rigging/installation/maintenance), directly mapping to the key topics in the passage about empennage components and their setup.",
+    "difficulty_tier": "medium",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "d5fc26b7-8d78-4b51-bd7d-0ab3abd7b351"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-080",
+    "observation": "Found some surface rust on a metal fitting for a flight control wire in the tail section. Also noted a small tear in the fabric skin near one of the stabilizer's trailing edges.",
+    "ground_truth_chunk_id": "0533b342-a325-4c3e-ae4d-17e15ca0d36a",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Empennage",
+    "page_reference": "150",
+    "rationale": "The observation describes corrosion on a 'metal fitting for a flight control wire in the tail section,' which maps to 'Inspect the steel structure for damage or pitting from corrosion' under TAIL SURFACES, and also mentions 'control cables for wear or corrosion' under FUSELAGE. The 'small tear in the fabric skin' directly points to 'Check the control surfaces for minor damage such as tears or holes in the fabric' under TAIL SURFACES. The informal language and specific findings make this passage the best match.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "0533b342-a325-4c3e-ae4d-17e15ca0d36a"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-081",
+    "observation": "Rudder feels a bit off-center, and I'm not getting full throw to the left. Seems like the control cable attachment point at the horn might need tweaking, or maybe a hinge is dry.",
+    "ground_truth_chunk_id": "1802e3a9-b38c-4f71-8079-16d54db4d26d",
+    "ground_truth_fault_code": "Tail Wheel does not respond to rudder pedal",
+    "manual_source": "SC10000AMM",
+    "section_system": "Empennage",
+    "page_reference": "152",
+    "rationale": "The observation describes issues with rudder centering and full travel, explicitly mentioning the control cable attachment and hinges. Section (c) addresses centering, full travel verification, and adjustments at the 'rear cable attach fitting' (rudder horn connection), while section (d) mentions lubricating 'hinge pins and pivot points'.",
+    "difficulty_tier": "medium",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "1802e3a9-b38c-4f71-8079-16d54db4d26d"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-082",
+    "observation": "Stick felt super sloppy, like a wet noodle. Pulled that horn thing off the elevator, the pinhole was all egg-shaped and wallowed out. Swapped it for a new one, feels tight now.",
+    "ground_truth_chunk_id": "9b25fb0d-5f0d-44ea-b3c8-dc05703fc081",
+    "ground_truth_fault_code": "Lost motion in control sticks",
+    "manual_source": "SC10000AMM",
+    "section_system": "Empennage",
+    "page_reference": "153",
+    "rationale": "The observation describes a finding of 'slop' in the elevator control linkage, specifically at the 'cable connects to the tail surface' and mentions 'retaining pin or bolt at the horn'. This directly points to issues with the mechanical connection of the elevator control cable to the elevator horn, and its fasteners, which is the precise subject of the source passage's 'Elevator Horn Installation' and 'control cable connections to elevator horns using various fasteners' content.",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "9b25fb0d-5f0d-44ea-b3c8-dc05703fc081"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-083",
+    "observation": "During the taxi check, the whole back end felt kinda loose, almost like a shimmy. Heard a faint rattling sound from the right side of the tail when we hit a little bump. Pretty sure that bolt holding the front of the right horizontal wing thingy isn't snugged down right.",
+    "ground_truth_chunk_id": "528b5f9b-0734-4f17-b1a0-ae81ac1548c0",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Empennage",
+    "page_reference": "156",
+    "rationale": "The observation directly references the installation of the 'right horizontal stabilizer' and issues with 'tube alignment' and 'drilling procedure', as well as the 'torque spec for the main attachment bolt', all of which are covered in detail within the specified section regarding new tube installation and final fastening.",
+    "difficulty_tier": "hard",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "528b5f9b-0734-4f17-b1a0-ae81ac1548c0"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-084",
+    "observation": "Pulled the old tail string 'cause it was all wobbly. Found some jackass drilled right through the mounting bracket, made the whole thing useless. Gotta swap out that whole piece of junk and get a solid connection.",
+    "ground_truth_chunk_id": "bd622db9-48c6-49bb-a9e6-326a626cd1fd",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Empennage",
+    "page_reference": "158",
+    "rationale": "The observation mentions 'rear stabilizer tension lines' which are synonymous with tail brace wires, and expresses a concern about 'punch through... when making new attachment holes,' directly aligning with the passage's warning 'DO NOT DRILL CLEAR THROUGH' and its topic 'Tail Brace Wire Installation'.",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "bd622db9-48c6-49bb-a9e6-326a626cd1fd"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-085",
+    "observation": "Having trouble getting the elevator horn assembly to sit correctly. Need a diagram for the component connections.",
+    "ground_truth_chunk_id": "8842ec5f-3361-4984-ad5c-3f94fa4b2c9b",
+    "ground_truth_fault_code": "Full elevator travel cannot be achieved",
+    "manual_source": "SC10000AMM",
+    "section_system": "Empennage",
+    "page_reference": "161",
+    "rationale": "The observation directly mentions 'elevator horn assembly' and 'component connections', which aligns perfectly with the passage's title 'Elevator Horn Installation' and its description of 'assembly of an elevator control mechanism showing its components and connections'.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "8842ec5f-3361-4984-ad5c-3f94fa4b2c9b"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-086",
+    "observation": "During the post-maintenance flight, the aircraft exhibited a persistent yaw to the right, even with neutral rudder pedal input. On inspection, the vertical stabilizer's control linkage was found to be improperly adjusted, causing the rudder to be slightly deflected to port. This mis-rigging of the rear flight controls is likely contributing to the unexpected directional pull.",
+    "ground_truth_chunk_id": "01842b92-93a0-4217-b4f8-fae8d178de38",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Empennage",
+    "page_reference": "162",
+    "rationale": "The technician found significant structural damage requiring a substantial repair ('cutting and welding'), and is inquiring about the necessity for 'special approval.' This directly maps to the manual's policy statement regarding unauthorized major repairs or alterations and the procedure for obtaining engineering approvals for such work.",
+    "difficulty_tier": "medium",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "01842b92-93a0-4217-b4f8-fae8d178de38"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-087",
+    "observation": "The flap lever isn't staying in its selected position. I suspect the locking pin or latch mechanism is worn out and needs to be swapped.",
+    "ground_truth_chunk_id": "d363189e-281e-472a-a351-32da87c9b619",
+    "ground_truth_fault_code": "Flaps won't stay in position at second or third notch",
+    "manual_source": "SC10000AMM",
+    "section_system": "Flight Controls",
+    "page_reference": "163",
+    "rationale": "The observation describes a failure of the flap handle's locking mechanism, directly indicating the need for replacement or repair of the flap handle lock, which is the specific subject of the provided passage section.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "d363189e-281e-472a-a351-32da87c9b619"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-088",
+    "observation": "Elevator control stick feels like it's binding or not allowing full up deflection. Checked cable tension and it was below recommended limits, and the stick barely cleared the dash when pushed forward.",
+    "ground_truth_chunk_id": "28817dd3-ff6e-4080-b0af-1f83b79181b9",
+    "ground_truth_fault_code": "Full elevator travel cannot be achieved",
+    "manual_source": "SC10000AMM",
+    "section_system": "Flight Controls",
+    "page_reference": "166",
+    "rationale": "The observation describes issues with elevator travel, cable tension, and control stick clearance, all of which are specific checks and adjustments detailed in the rigging section of the provided passage for elevators.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "ambiguous_alternatives": [
+      "Excessive resistance to movement of control sticks"
+    ],
+    "ground_truth_chunk_ids": [
+      "28817dd3-ff6e-4080-b0af-1f83b79181b9"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-089",
+    "observation": "Swapped out the whole rear cable fitting cause the holes were totally wallowed out; couldn't get the damn rudder travel to hold for nothin', felt all sloppy.",
+    "ground_truth_chunk_id": "bc29d5c7-d1e4-48a1-a385-3ef57f7a4f24",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Flight Controls",
+    "page_reference": "167",
+    "rationale": "The observation directly mentions the rudder not being centered and its travel limits being off, which are both explicit checks and adjustments detailed in the 'RIGGING' section of the provided passage (points a, c, and d).",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "bc29d5c7-d1e4-48a1-a385-3ef57f7a4f24"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-090",
+    "observation": "Flap's acting real sticky when I try to drop it, feels like it's binding up. Gotta really yank the handle to get it moving, and it don't go down all the way. Heard a weird groan from that side too.",
+    "ground_truth_chunk_id": "03e2d7ca-f003-4bcc-b291-d9c4f1281e02",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Flight Controls",
+    "page_reference": "170",
+    "rationale": "The observation describes issues with 'outboard flap attachment hardware,' 'hinge bolt,' and 'spacing,' which directly correspond to steps (b), (d), and (e) in the passage regarding the installation and securing of the flap hinges and hardware, including the use of spacer washers.",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "03e2d7ca-f003-4bcc-b291-d9c4f1281e02"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-091",
+    "observation": "Pilot reported the flap selector feels gritty and sometimes doesn't hold its position. It's tough to move through all the settings.",
+    "ground_truth_chunk_id": "c234aeac-d05d-4aea-b994-01e7fe025eb6",
+    "ground_truth_fault_code": "Flaps won't stay in position at second or third notch",
+    "manual_source": "SC10000AMM",
+    "section_system": "Flight Controls",
+    "page_reference": "172",
+    "rationale": "The observation describes issues with the flap selector's feel ('gritty'), its ability to 'hold its position' (indicating a lock mechanism issue), and 'tough to move through all the settings' (suggesting restricted movement or lubrication needs), directly aligning with the 'FLAP HANDLE LOCK REPLACEMENT' and 'CHECK FLAP MOVEMENT' sections, as well as 'LUBRICATE' instructions.",
+    "difficulty_tier": "easy",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "c234aeac-d05d-4aea-b994-01e7fe025eb6"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-092",
+    "observation": "Checked the aileron hookup and noticed the cotter pin securing the cable fork to the horn was gone. The castle nut also felt a little loose.",
+    "ground_truth_chunk_id": "1e4f39ef-4023-4a48-868b-347140040f53",
+    "ground_truth_fault_code": "Lost motion in control sticks",
+    "manual_source": "SC10000AMM",
+    "section_system": "Flight Controls",
+    "page_reference": "174",
+    "rationale": "The observation directly mentions a 'cotter pin' and 'castle nut' related to the 'aileron hookup' (implying cable to horn), which are key components and the attachment method described in the passage for the aileron control cable installation.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "ambiguous_alternatives": [
+      "Improper aileron travel"
+    ],
+    "ground_truth_chunk_ids": [
+      "1e4f39ef-4023-4a48-868b-347140040f53"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-093",
+    "observation": "Got a new squawk come in; the bird's acting up. Need to figure out what's wrong and how to fix it.",
+    "ground_truth_chunk_id": "7528436a-c0bc-4dc2-afb9-c426f04cff5b",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Landing Gear",
+    "page_reference": "176",
+    "rationale": "The observation describes a general problem ('squawk', 'acting up') and the need to identify its cause and solution ('figure out what's wrong and how to fix it'), which directly aligns with the purpose of a 'TROUBLESHOOTING' section.",
+    "difficulty_tier": "easy",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "7528436a-c0bc-4dc2-afb9-c426f04cff5b"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-094",
+    "observation": "During reassembly of the main gear, I noticed a slight gap where the leg meets the airframe mount. It looks like it needs some shimming to fit correctly.",
+    "ground_truth_chunk_id": "4e56eb77-4617-455f-b576-43d204c40cc2",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Landing Gear",
+    "page_reference": "182",
+    "rationale": "The observation directly describes a gap between the landing gear leg and the fuselage attachment point, which is a specific issue addressed in step (c) of the installation instructions, requiring washers to fill the gap. This detail makes the passage the best match.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "4e56eb77-4617-455f-b576-43d204c40cc2"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-095",
+    "observation": "Had to swap out that main bushing connecting the springs to the tail wheel. It was completely chewed up, causing a ton of slop and making the steerable wheel feel super vague on the ground. Definitely needed the replacement to get rid of that clunky movement.",
+    "ground_truth_chunk_id": "c68eabe4-10e0-455a-9cfa-9ac1173d2b91",
+    "ground_truth_fault_code": "Tail Wheel does not respond to rudder pedal",
+    "manual_source": "SC10000AMM",
+    "section_system": "Landing Gear",
+    "page_reference": "183",
+    "rationale": "The observation describes a loose tail wheel and the need to remove the assembly to inspect spring connections, directly aligning with the manual section on 'Removal of Tail Wheel and Leaf Springs' and its associated hardware.",
+    "difficulty_tier": "medium",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "c68eabe4-10e0-455a-9cfa-9ac1173d2b91"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-096",
+    "observation": "That whole tail wheel was kinda cockeyed, like the plane was limping. The springy bits were all twisted up, so we had to swap 'em out for a fresh set.",
+    "ground_truth_chunk_id": "70f58374-c837-497d-b48c-36fa0f243ec2",
+    "ground_truth_fault_code": "Tail Wheel does not absorb shock",
+    "manual_source": "SC10000AMM",
+    "section_system": "Landing Gear",
+    "page_reference": "185",
+    "rationale": "The observation describes specific minor damage (twisted leaf spring, minor dent in fork) to tail wheel components, directly referencing the manual's guidance on checking leaf springs for twisting, inspecting the fork for damage, and the allowance for minor realignments like dents and bends, as well as when replacement is necessary.",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "70f58374-c837-497d-b48c-36fa0f243ec2"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-097",
+    "observation": "Just finished a long flight, the prop blades are caked with bugs and dirt. The cockpit displays are dusty, and the seats could use a good wipe-down and some covers before the next trip.",
+    "ground_truth_chunk_id": "793929a0-a3d8-41d3-827f-5bfba6486fc1",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "SC10000AMM",
+    "section_system": "Maintenance Practices",
+    "page_reference": "300",
+    "rationale": "The observation mentions cleaning the propeller ('caked with bugs and dirt'), cleaning instruments/panel ('cockpit displays are dusty'), and cleaning/covering seats ('seats could use a good wipe-down and some covers'), directly aligning with the maintenance practices described in sections (g), (h), and (i) of the passage. The language is informal, and no phrases of 4+ words are copied.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "793929a0-a3d8-41d3-827f-5bfba6486fc1"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-098",
+    "observation": "Just swapped out the main tail wheel bearing. The inner and outer races were severely galled and pitted, felt like sandpaper when I spun it. Definitely beyond serviceable limits, causing excessive play.",
+    "ground_truth_chunk_id": "ac9ed553-80ba-4910-830e-33d360cded77",
+    "ground_truth_fault_code": "Tail Wheel Shimmies",
+    "manual_source": "SC10000AMM",
+    "section_system": "Maintenance Practices",
+    "page_reference": "190",
+    "rationale": "The observation describes 'excessive play' and 'worn or damaged internal components like the bearing or races' in the tailwheel, directly aligning with the manual's instruction to 'Inspect the bearing (15, Figure 6.3.7.5) and races for wear or damage. Replace if necessary.' This phrasing avoids copying directly from the source while clearly pointing to the diagnostic need for this specific section.",
+    "difficulty_tier": "medium",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "ac9ed553-80ba-4910-830e-33d360cded77"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-099",
+    "observation": "Tail wheel's got a nasty wobble goin' on, feels like it's gonna shake itself right off the back. Heard a metal-on-metal clunking sound when I tried to taxi it slow; bet somethin's loose down there where it bolts up.",
+    "ground_truth_chunk_id": "12174618-571a-4d9d-87cf-8de313ff9fb0",
+    "ground_truth_fault_code": "Tail Wheel Shimmies",
+    "manual_source": "SC10000AMM",
+    "section_system": "Maintenance Practices",
+    "page_reference": "192",
+    "rationale": "The observation describes looseness in the tail wheel assembly and leaf springs, as well as incorrect tension in the steering chains. This directly relates to the installation and torque procedures (steps a, b, f, g, h) and the chain adjustment (step i) detailed in the passage.",
+    "difficulty_tier": "hard",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "12174618-571a-4d9d-87cf-8de313ff9fb0"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-100",
+    "observation": "The left main brake pedal goes almost to the floor before engaging. Saw a small fluid weep around the brake caliper assembly when inspecting.",
+    "ground_truth_chunk_id": "8f9dd92c-8ff9-433b-89b9-18e5ff6625dd",
+    "ground_truth_fault_code": "Unable to obtain sufficient hydraulic brake pressure, excessive toe pedal travel, or spongy pedal",
+    "manual_source": "SC10000AMM",
+    "section_system": "Wheel & Brake",
+    "page_reference": "193",
+    "rationale": "This observation describes a brake system performance issue (pedal travel) and a specific finding (fluid weep near the caliper), directly pointing to the 'Brake Calipers' and potentially 'Master Cylinder' sub-sections within the 'WHEEL & BRAKE ASSEMBLIES' passage.",
+    "difficulty_tier": "easy",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "8f9dd92c-8ff9-433b-89b9-18e5ff6625dd"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-101",
+    "observation": "Felt a real bad shimmy coming from the front during run-up, like that big fan ain't spinnin' right. Heard a kinda rhythmic thudding too, felt it right through the floorboards. Definitely ain't normal, somethin's off with that thing up front.",
+    "ground_truth_chunk_id": "ba67ffd9-2ff0-4363-accf-a2fa017814bb",
+    "ground_truth_fault_code": "Engine vibration",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "General",
+    "page_reference": "5",
+    "rationale": "The technician is looking for official documentation regarding the installation and setup of major aircraft components (engine, propeller, and by extension, other installed equipment), which directly maps to the list of reference manuals provided in the AS-AMM-01-000 'GENERAL' section.",
+    "difficulty_tier": "hard",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "ba67ffd9-2ff0-4363-accf-a2fa017814bb"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-102",
+    "observation": "We're putting in the new traffic awareness antennas on the WT9's instrument board. Need to confirm the mounting steps.",
+    "ground_truth_chunk_id": "31ebf3e9-c4bc-47f4-a98a-7d2ec48dca3e",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Navigation",
+    "page_reference": "481",
+    "rationale": "The observation mentions 'WT9', 'traffic awareness antennas' (referring to FLARM/ADS-B), and 'instrument board' (for instrument panel cover), and 'mounting steps' (for installation), directly aligning with the passage's content.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "31ebf3e9-c4bc-47f4-a98a-7d2ec48dca3e"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-103",
+    "observation": "Pilot reported scratchy comms on the WT9. Found the VHF antenna looking pretty worn out, probably needs to be replaced.",
+    "ground_truth_chunk_id": "75bfee4e-fb86-4547-97b4-76e6354c866c",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Communications",
+    "page_reference": "238",
+    "rationale": "The observation mentions 'WT9' and 'VHF antenna' needing replacement, which directly points to the 'VHF COMM Antenna Removal / Installation' section for this specific aircraft model.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "75bfee4e-fb86-4547-97b4-76e6354c866c"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-104",
+    "observation": "Pilot reported the flaps are tough to move, feels like a mechanical hang-up. Found excessive play in the actuating rods connecting to the wing's main cross tube.",
+    "ground_truth_chunk_id": "f8d48aa0-18d3-4444-9f61-a0889b10014f",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Equipment & Furnishings",
+    "page_reference": "337",
+    "rationale": "The observation describes a flap control issue ('tough to move,' 'mechanical hang-up') and a specific finding ('excessive play in actuating rods,' 'wing's main cross tube'). This directly points to the flap control system, specifically issues with linkages ('actuating rods') and the torsion tube ('main cross tube'), making the diagram of a 'flap control system featuring a torsion tube and linkages' the best match.",
+    "difficulty_tier": "easy",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "f8d48aa0-18d3-4444-9f61-a0889b10014f"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-105",
+    "observation": "Engine was spitting and sputtering like crazy on the last run-up, almost crapped out. Pulled the fuel filter and holy cow, that thing was totally plugged with crud, looked like nasty sludge. Swapped the old clogged one for a fresh can, she's running smooth now.",
+    "ground_truth_chunk_id": "c09a5a87-7c45-43de-b902-8eddb08e134d",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "General",
+    "page_reference": "53",
+    "rationale": "The technician is looking for the 'contents' or checklist for a 'periodic inspection' (specifically a 100-hour check), which directly maps to the passage's topic.",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "c09a5a87-7c45-43de-b902-8eddb08e134d"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-106",
+    "observation": "During pre-flight, the aileron felt unusually stiff, almost gritty, when moving the stick. This bird's been operating in coastal regions a lot, so I'm thinking some accelerated degradation in the control linkages is the culprit. We need to pull the covers and inspect it before it flies again.",
+    "ground_truth_chunk_id": "f8415447-ebc2-4417-bbf8-7ffe95fff50d",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Time Limits & Maintenance Checks",
+    "page_reference": "55",
+    "rationale": "The observation describes accelerated wear/corrosion due to specific environmental conditions (humid, coastal) and commercial usage (flight training), directly referencing the need to adjust inspection frequency. This aligns perfectly with the 'Special Conditions' section and the '100-HOUR INSPECTION' definition which discusses abnormal environments influencing inspection frequency and commercial operations requiring specific inspection types.",
+    "difficulty_tier": "medium",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "f8415447-ebc2-4417-bbf8-7ffe95fff50d"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-107",
+    "observation": "During pre-flight ground run, the engine RPM was erratic, fluctuating wildly outside normal operating parameters. There was a distinct sputtering sound and a faint smell of unburnt fuel, indicating an issue with combustion. This degradation wasn't noted in previous logs and suggests a potential component performance deviation not covered by standard operational guidelines.",
+    "ground_truth_chunk_id": "3071f828-a0e9-43f6-bfca-6f88ac986bfc",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Time Limits & Maintenance Checks",
+    "page_reference": "56",
+    "rationale": "The technician describes a repair task for which instructions are readily available in the 'service book' (synonym for maintenance manual), directly aligning with the definition of 'MINOR REPAIR, ALTERATION, OR MAINTENANCE'.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "3071f828-a0e9-43f6-bfca-6f88ac986bfc"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-108",
+    "observation": "The pilot landed pretty hard after that crosswind gust. Gotta do a thorough look-over for anything bent or cracked before it flies again.",
+    "ground_truth_chunk_id": "6dc5671d-5edb-4930-bcba-481a0ae143a5",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Time Limits & Maintenance Checks",
+    "page_reference": "59",
+    "rationale": "The observation describes an abnormal operational event (hard landing due to crosswind) that necessitates an immediate, non-routine inspection for potential damage. This directly aligns with the 'Unscheduled maintenance checks' section, which addresses 'Abnormal aircraft operations' requiring 'special maintenance checks', distinguishing it from routine scheduled inspections.",
+    "difficulty_tier": "easy",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "6dc5671d-5edb-4930-bcba-481a0ae143a5"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-109",
+    "observation": "Heard a gnarly metal-on-metal racket from the nose wheel area during brake check. Found the braking plate on the nose landing gear leg was loose, probably due to some failed blind rivets, causing intermittent drag and a noticeable pull to the right.",
+    "ground_truth_chunk_id": "d66e63e9-2fb6-442d-b86d-e4fae74b2ef8",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Landing Gear",
+    "page_reference": "413",
+    "rationale": "The observation directly mentions the 'brake plate' (referring to 'braking plate'), 'carbon leg' (referring to 'carbon fork'), and a need to 'pull the whole assembly' (referring to 'nose landing gear') due to failing fasteners and cracks. This strongly aligns with the removal and installation procedures for these specific components detailed in the passage, particularly steps (q) for removal and (b) for installation of the carbon fork and braking plate, and the general nose landing gear removal and inspection steps.",
+    "difficulty_tier": "medium",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "d66e63e9-2fb6-442d-b86d-e4fae74b2ef8"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-110",
+    "observation": "Engine oil pressure sensor M101 givin' erratic readings, jumpin' all over the place during ground run. Suspect a loose connection or bad insulation at the sensor harness near the pump, probably a faulty shrink tube. Seein' some oil residue there too.",
+    "ground_truth_chunk_id": "f057d9cb-33d1-47d9-9357-7f4f00893fc1",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Powerplant",
+    "page_reference": "673",
+    "rationale": "The observation points to issues with pressure and temperature sensors (oil pressure, cylinder head temps) and uninsulated wires, directly mapping to steps (ff) and (gg) which involve connecting and insulating these sensors, and also (jj) and (kk) which cover insulation and securing of wires/hoses.",
+    "difficulty_tier": "easy",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "f057d9cb-33d1-47d9-9357-7f4f00893fc1"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-111",
+    "observation": "That little Klixon for the stick trim kept poppin' out; it was hot to the touch and smelled kinda fried. Swapped the bad breaker, now the nose trim works again.",
+    "ground_truth_chunk_id": "535e8da8-06c4-4b4c-9b1b-81b70da6fceb",
+    "ground_truth_fault_code": "Burning smell in the cockpit",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Electrical Power",
+    "page_reference": "260",
+    "rationale": "The observation describes a technician finding two different brands of circuit breakers on the aircraft, specifically mentioning a KLIXON for the pitch trim system and ETAs for other circuits. This directly correlates to the passage which specifies KLIXON breakers for trim systems and ETA breakers for remaining circuits.",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "535e8da8-06c4-4b4c-9b1b-81b70da6fceb"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-112",
+    "observation": "Swapped out the aileron trim tab actuator. It was totally shot, making a grinding sound whenever the trim was adjusted, not just a little play. Looks like the last scheduled maint. didn't comply with that specific service bulletin about the wear limits.",
+    "ground_truth_chunk_id": "6c42df6e-4835-484f-8be6-465eac1b521a",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Time Limits & Maintenance Checks",
+    "page_reference": "62",
+    "rationale": "The technician is explicitly asking for a definitive list of documentation (manuals, ADs, bulletins) required to perform 'all checks' or inspections, which directly maps to the passage detailing the mandatory references for 'All inspections listed in this chapter'.",
+    "difficulty_tier": "medium",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "6c42df6e-4835-484f-8be6-465eac1b521a"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-113",
+    "observation": "Got a wet spot under the main gear, like brake juice is seepin' out. Pedal feels real mushy now, gotta pump it a few times to get anything.",
+    "ground_truth_chunk_id": "bfa94027-3f39-4fe2-9a36-712625c917a5",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Landing Gear",
+    "page_reference": "435",
+    "rationale": "The observation describes a leak at a banjo fitting on a brake line (landing gear), and specifically mentions the metal braid (stainless steel fibers) interfering with the sealing washer (olive). This directly relates to the CAUTION in the passage about ensuring all stainless steel fibers are outside the olive during banjo fitting assembly.",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "bfa94027-3f39-4fe2-9a36-712625c917a5"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-114",
+    "observation": "During the pre-flight check, I noticed the elevator surface wasn't reaching its expected travel limits, particularly on the down side. It seems like the connecting rod assemblies or their pivot points might be out of adjustment, preventing full control input.",
+    "ground_truth_chunk_id": "36c9bd37-71b8-4076-bad6-2c104f573027",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Equipment & Furnishings",
+    "page_reference": "321",
+    "rationale": "",
+    "difficulty_tier": "medium",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "36c9bd37-71b8-4076-bad6-2c104f573027"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-115",
+    "observation": "During the 100-hour, I found a section of the main wire harness exhibiting significant thermal stress near the hydraulic pump. The outer sheathing feels brittle to the touch and shows clear signs of melting, almost smelling burnt. That insulation is compromised, definitely a potential for a short.",
+    "ground_truth_chunk_id": "39494945-d301-4ca2-a2e3-6ed92e22fbd0",
+    "ground_truth_fault_code": "Burning smell in the cockpit",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Time Limits & Maintenance Checks",
+    "page_reference": "68",
+    "rationale": "The observation describes specific wiring issues like chafing ('rubbing against a frame', 'outer jacket looks worn through') and loose connections ('connector pins felt a bit wiggly'), which are direct matches for the inspection items listed under 'G. Wiring'.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "39494945-d301-4ca2-a2e3-6ed92e22fbd0"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-116",
+    "observation": "Was doing a quick check and saw that big plastic box where the engine gulps air was all cracked up near the hose. Heard a weird hiss when the motor was running, like it's sucking air from someplace it shouldn't. Gonna need to swap that whole air intake housing out, it's letting junk in.",
+    "ground_truth_chunk_id": "c19b6868-d45b-4ece-8e13-ca71790e8238",
+    "ground_truth_fault_code": "Engine runs irregularly or misfires occasionally",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Powerplant",
+    "page_reference": "682",
+    "rationale": "The observation directly mentions the 'air intake box' and the need to 'get it off to properly inspect the seals and mounting,' which strongly points to the 'Airbox Removal / Installation' section and its related diagrams concerning air intake system components.",
+    "difficulty_tier": "hard",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "c19b6868-d45b-4ece-8e13-ca71790e8238"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-117",
+    "observation": "Pulled the main chute deployment cartridge; had a fault code for an open circuit on the igniter, and it was already past its shelf life anyway. Not taking chances with the whole emergency recovery system, so we're installing a fresh unit. Gonna run a full system test after the new one's in.",
+    "ground_truth_chunk_id": "1381e31e-b9ec-4a0d-a94f-94521c98e1a1",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Equipment & Furnishings",
+    "page_reference": "280",
+    "rationale": "The observation clearly states the need to remove the 'parachute system' for a 'check' (implying inspection/repack), which directly points to the manual section on 'Emergency Parachute System Removal / Installation'.",
+    "difficulty_tier": "medium",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "1381e31e-b9ec-4a0d-a94f-94521c98e1a1"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-118",
+    "observation": "Time to look up the routine checks for the WT9. I need the full list of scheduled items for this light sport aircraft.",
+    "ground_truth_chunk_id": "bd9ddc3b-731f-4520-83d9-e87d92d21eec",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Time Limits & Maintenance Checks",
+    "page_reference": "78",
+    "rationale": "The observation directly mentions needing 'routine checks' and 'scheduled items' for a 'WT9 light sport aircraft', which aligns perfectly with the passage detailing 'PERIODIC INSPECTIONS' and 'Scheduled Maintenance Tasks' for the 'WT9 Dynamic LSA'.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "bd9ddc3b-731f-4520-83d9-e87d92d21eec"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-119",
+    "observation": "Post-assembly, the cabin heat lever won't move to the full open position. It feels like something is binding up when trying to operate it.",
+    "ground_truth_chunk_id": "a875182a-50af-4036-8e08-daf8e3ed3930",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Air Conditioning & Heating",
+    "page_reference": "229",
+    "rationale": "The observation describes a control lever (cabin heat, which is a type of flap/control) not operating correctly, specifically not reaching its full range of motion. This directly relates to section (o) 'Operation of control flap (fully open and fully close)' and potentially the 'Heating Control Removal / Installation' diagram, indicating a post-maintenance check failure.",
+    "difficulty_tier": "medium",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "a875182a-50af-4036-8e08-daf8e3ed3930"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-120",
+    "observation": "Popped the little access door by the wing root, and sure enough, that cable was all frayed and binding up. Swapped the whole damn thing, now the flap lever actually moves without grinding and sticking.",
+    "ground_truth_chunk_id": "06a45f37-a954-4175-855a-5becb737b7fb",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Time Limits & Maintenance Checks",
+    "page_reference": "89",
+    "rationale": "The technician is looking for information on how an access panel is attached ('how it's secured') and what components are behind it ('what's supposed to be under there'). The source passage explicitly covers 'how hatches / covers are attached' and 'what components are accessible after opened / removed' in its description of hatches and covers.",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "06a45f37-a954-4175-855a-5becb737b7fb"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-121",
+    "observation": "Need to get this bird up for a gear swing check, but it's pretty windy out here. Also, wondering if we need to drain the gas before we lift it.",
+    "ground_truth_chunk_id": "5ba2c123-212d-4219-8ecf-9e7298796ea3",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Lifting & Shoring",
+    "page_reference": "99",
+    "rationale": "The observation discusses the need to 'get this bird up' (implying jacking/lifting), mentions environmental conditions ('windy out here' mapping to 'protected from wind'), and asks about fuel levels ('drain the gas' mapping to 'full fuel tanks'). This combination of factors points directly to the general procedures for lifting and shoring.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "5ba2c123-212d-4219-8ecf-9e7298796ea3"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-122",
+    "observation": "Man, that front lift point was a mess, fluid all over the concrete and the jack just kept sinking. Had to yank that leaky thing outta there, smelled like old hydraulic juice.",
+    "ground_truth_chunk_id": "a90ad8fb-f735-432a-b284-a22aab3b0b41",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Lifting & Shoring",
+    "page_reference": "101",
+    "rationale": "The observation explicitly mentions needing to 'get the aircraft elevated' and 'exact spots to place the stands' and 'proper lifting points', which directly correlates to the 'Jacking' procedure and the 'Description' of jacking point locations in the passage. It uses informal language and avoids direct copying.",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "a90ad8fb-f735-432a-b284-a22aab3b0b41"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-123",
+    "observation": "Heard a weird, faint groaning sound coming from up front when we were doing the walk-around, right near where the lift points are. Looked closer and saw a fresh nasty crease in the metal, just behind that 'LIFT HERE' sticker. Looks like someone put the jack in the wrong spot or something slipped.",
+    "ground_truth_chunk_id": "f65946b8-92ab-4e3e-b92f-8cdb7998c594",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Lifting & Shoring",
+    "page_reference": "103",
+    "rationale": "The observation describes a concern about aircraft stability ('tipping over') when working on the rear section ('aft fuselage'). This directly aligns with the manual section's purpose: 'Before carrying out any maintenance in the rear section of aircraft, shore the aircraft to avoid upset'.",
+    "difficulty_tier": "hard",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "f65946b8-92ab-4e3e-b92f-8cdb7998c594"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-124",
+    "observation": "That front strut was totally blown, oil splattered all over the pavement. She was sitting way low on that side, couldn't get her level for the weigh-in no matter what. Just swapped it out, now she sits right.",
+    "ground_truth_chunk_id": "9af84c13-cea6-4677-be89-7deb96a2904e",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Leveling & Weighing",
+    "page_reference": "107",
+    "rationale": "The observation explicitly mentions the need to address the aircraft's 'level' state and 'weight and balance', which are the primary topics covered in the referenced general chapter and its sub-chapters 08-10 (leveling) and 08-20 (weighing and CG calculation).",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "9af84c13-cea6-4677-be89-7deb96a2904e"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-125",
+    "observation": "After the recent jack-up for gear work, the airframe clearly isn't sitting right; when eyeballing the canopy frame, it's pitched nose-down more than expected, suggesting the longitudinal axis is off. That spirit bubble must've been way out of whack when they finished up.",
+    "ground_truth_chunk_id": "f6ea3439-d7c0-45a0-9d12-9e5b7aa63864",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Leveling & Weighing",
+    "page_reference": "109",
+    "rationale": "The observation describes the action of 'leveling the aircraft' using 'jacks' (stands), and specifies checking 'lateral and longitudinal' alignment with a 'spirit level' (bubble level) placed on the 'cabin sills' (door sills) and 'canopy frame' (front canopy), directly matching the detailed procedure in the passage for aircraft leveling.",
+    "difficulty_tier": "medium",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "f6ea3439-d7c0-45a0-9d12-9e5b7aa63864"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-126",
+    "observation": "Just replaced the right main gear wheel. Its sidewall was severely deformed, making it impossible to adjust for proper aircraft leveling. Kept losing air pressure, totally shot.",
+    "ground_truth_chunk_id": "f07cf8c6-7978-41f3-8fe1-e3b0387634f6",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Leveling & Weighing",
+    "page_reference": "110",
+    "rationale": "The observation describes the need to level the aircraft for an inspection, specifically mentioning tire deflation and using a spirit level as methods, which are central to the provided manual passage on aircraft leveling.",
+    "difficulty_tier": "easy",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "f07cf8c6-7978-41f3-8fe1-e3b0387634f6"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-127",
+    "observation": "Swapped out the old aux power unit for a new model; that heavy sucker was throwing off the longitudinal axis balance, making the bird feel squirrely on rotation. Had to re-do the basic empty weight and moment calc after the install, as the reference datum measurement shifted big time.",
+    "ground_truth_chunk_id": "b46b7edc-78b8-4ffd-a811-2589286fffb7",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Leveling & Weighing",
+    "page_reference": "113",
+    "rationale": "The observation directly addresses the need to determine updated empty weight and center of gravity after an 'extended repair' and 'repainting,' which are explicitly mentioned in the passage as triggers for re-weighing.",
+    "difficulty_tier": "medium",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "b46b7edc-78b8-4ffd-a811-2589286fffb7"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-128",
+    "observation": "During the ground run, noticed the rudder wasn't responding cleanly; felt super sloppy with excessive play in the pedals. There's a subtle grinding noise coming from the tail during full deflection, likely pointing to an issue with the control components or bearings. We'll need to get in there and check the rudder attachment points and linkages.",
+    "ground_truth_chunk_id": "dde3df35-a035-4e45-b9e9-7dab27272d10",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Stabilizers",
+    "page_reference": "595",
+    "rationale": "",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "dde3df35-a035-4e45-b9e9-7dab27272d10"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-129",
+    "observation": "Customer called saying he couldn't get the tow bar pins to fully seat into the nose gear, and he was worried it might come off while moving the plane. He tried forcing it but no luck.",
+    "ground_truth_chunk_id": "4985fea3-2218-4d6c-b871-55791163c79e",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Towing & Taxiing",
+    "page_reference": "123",
+    "rationale": "This observation describes a specific issue with tow bar pin engagement, which is directly addressed in the WARNING section of the provided passage regarding incorrect engagement and detachment risk during towing.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "4985fea3-2218-4d6c-b871-55791163c79e"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-130",
+    "observation": "Can't seem to get the LSA to budge. Tow bar is on, but I think I'm missing a step before moving it, or maybe the brakes are still set?",
+    "ground_truth_chunk_id": "f069f9da-ecb5-4e1a-9160-0b6ccded9e5a",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Towing & Taxiing",
+    "page_reference": "124",
+    "rationale": "The observation describes a situation where an aircraft is not moving despite having a tow bar attached, suggesting an issue with pre-towing steps like releasing brakes or removing chocks, which are explicitly covered in the 'Aircraft towing' procedure.",
+    "difficulty_tier": "easy",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "f069f9da-ecb5-4e1a-9160-0b6ccded9e5a"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-131",
+    "observation": "Owner asked about procedures for moving the aircraft under its own power from the hangar to the tie-down spot, and who is authorized to do so. They seemed a bit unsure about safe ground operations.",
+    "ground_truth_chunk_id": "e1917204-55d7-49fe-b6ee-2f62fc3bc406",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Towing & Taxiing",
+    "page_reference": "127",
+    "rationale": "The observation directly addresses questions about authorized personnel and procedures for moving the aircraft with its engine, which are central themes in the 'TAXIING' section, including personnel qualification, safety warnings, and referring to the POH.",
+    "difficulty_tier": "easy",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "e1917204-55d7-49fe-b6ee-2f62fc3bc406"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-132",
+    "observation": "Need to tie down the bird better, forecast says high winds coming in. Where's the info on securing it for bad weather?",
+    "ground_truth_chunk_id": "d323bbd3-3f1d-4a5f-8a82-44b4ee8efac3",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Parking & Mooring",
+    "page_reference": "131",
+    "rationale": "The observation directly references 'tie down' and 'securing it for bad weather' due to 'high winds', which are key concepts for 'mooring', 'anchoring', and 'parking' in 'strong wind' conditions as discussed in the passage.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "d323bbd3-3f1d-4a5f-8a82-44b4ee8efac3"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-133",
+    "observation": "Just replaced the pitot-static inlet shield; the old one was totally shot, sun-baked and cracking right off the probe. Was barely protecting the sensor, so we tossed it. New cover is on tight now, good to go.",
+    "ground_truth_chunk_id": "f06d6477-d563-49c3-af58-0cb5e4275031",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Parking & Mooring",
+    "page_reference": "133",
+    "rationale": "The observation describes multiple issues related to securing the aircraft after operation: the parking brake not being properly set, the canopy/cockpit being left open, and the pitot probe lacking its protective cover. These directly map to specific steps within the 'Parking procedure' section of the manual.",
+    "difficulty_tier": "medium",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "f06d6477-d563-49c3-af58-0cb5e4275031"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-134",
+    "observation": "Owner wants to park the bird for a couple of months. Need to prep the motor and protect the prop blades from corrosion, especially since it'll be sitting by the water.",
+    "ground_truth_chunk_id": "1889fef1-df8e-4670-bc65-67bd9e688e50",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Parking & Mooring",
+    "page_reference": "135",
+    "rationale": "The observation describes a need to prepare the aircraft for a defined period of inactivity ('couple of months' implies 30-90 days storage), specifically mentioning 'prep the motor' (engine preservation) and 'protect the prop blades from corrosion' (propeller leading edge protection, prevent oxidation), with an environmental factor ('sitting by the water' implies marine/humid environment). This directly points to the temporary storage procedures and recommendations in the passage.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "1889fef1-df8e-4670-bc65-67bd9e688e50"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-135",
+    "observation": "After pulling the aircraft from its lengthy storage period, the powerplant is exhibiting some serious issues. It's running extremely rough, especially at idle, and there's a distinct whiff of old fuel around the exhaust. The fuel pressure gauge is bouncing all over the place, not holding a steady reading at all.",
+    "ground_truth_chunk_id": "0f341b58-d113-4779-a2f8-6d072e8e20b8",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Parking & Mooring",
+    "page_reference": "136",
+    "rationale": "The observation uses informal language like 'extended downtime,' 'disconnected the main power source,' 'emptied the fuel tanks,' 'engine preservation procedure,' and 'getting the wheel covers on,' which all strongly indicate actions related to long-term storage as described in the passage (battery removal, fuel drain, engine preservation, and exterior protection). The combination of these specific preservation actions makes it highly likely to match this passage.",
+    "difficulty_tier": "medium",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "0f341b58-d113-4779-a2f8-6d072e8e20b8"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-136",
+    "observation": "Found some minor gouging on a fuselage stiffener near the tail after that gusty weather; looks like someone tried to secure the bird there. Need to review proper tie-down points.",
+    "ground_truth_chunk_id": "35602448-c40c-448b-85cd-30b770d9e8bb",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Parking & Mooring",
+    "page_reference": "137",
+    "rationale": "The observation describes damage resulting from incorrect securing of the aircraft, specifically mentioning a non-designated area and the need to review proper tie-down points. This directly maps to the manual's section on 'MOORING', which details correct tie-down locations and cautions against attaching ropes directly to the structure.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "35602448-c40c-448b-85cd-30b770d9e8bb"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-137",
+    "observation": "Gotta secure this bird for the weekend. Need to get the tie-downs and chocks squared away, and cover the prop.",
+    "ground_truth_chunk_id": "88bd0f6f-84a3-4f46-8853-54fae0314be9",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Parking & Mooring",
+    "page_reference": "138",
+    "rationale": "The observation describes the technician's task of securing the aircraft for an extended period, specifically mentioning tie-downs, chocks, and propeller covers, which are all key elements of the aircraft mooring procedure detailed in the passage.",
+    "difficulty_tier": "easy",
+    "observation_type": "operational_anomaly",
+    "ground_truth_chunk_ids": [
+      "88bd0f6f-84a3-4f46-8853-54fae0314be9"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-138",
+    "observation": "That old battery was toast, barely got a click outta the starter, no juice at all. Saw some crusties on the terminals too, so I just binned it. New one spun the engine right up, no sweat.",
+    "ground_truth_chunk_id": "0727bdb5-f0dc-4742-85aa-ed5ad671b01c",
+    "ground_truth_fault_code": "Engine does not start",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Parking & Mooring",
+    "page_reference": "139",
+    "rationale": "The observation explicitly states the aircraft has been 'parked in the hangar for a few months' (implying temporary storage of 30-90 days) and needs to be 'readied for flight' (return to service). It also mentions specific findings like a slow cranking engine (pointing to battery check/engine operation) and 'water in the fuel tank sample' (directly referencing the fuel contamination test from the passage).",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ambiguous_alternatives": [
+      "Engine does not start/not easy to start"
+    ],
+    "ground_truth_chunk_ids": [
+      "0727bdb5-f0dc-4742-85aa-ed5ad671b01c"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-139",
+    "observation": "Found several internal instruction decals in the cockpit are faded and peeling, making them illegible. Needs to be swapped out.",
+    "ground_truth_chunk_id": "d15502bc-5213-4a8e-831e-021146856ce1",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Placards & Markings",
+    "page_reference": "143",
+    "rationale": "The observation describes placards (referred to as 'decals' and 'labels') that are 'faded and peeling' and 'illegible', which directly aligns with the manual's instruction to replace 'Missing, or placards with poor readability' and 'damaged placards'. The context of 'internal instruction' points to the general nature of placards described.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "d15502bc-5213-4a8e-831e-021146856ce1"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-140",
+    "observation": "Just replaced that exterior placard on the wing root, the one detailing max weight. It was so sun-bleached and cracked, you could barely make out the numbers \u2013 completely unreadable, which is a safety issue. Old one practically crumbled off in my hand.",
+    "ground_truth_chunk_id": "20c9ebe4-f05a-4784-be7f-d2fec4a529e5",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Placards & Markings",
+    "page_reference": "145",
+    "rationale": "The observation describes a damaged exterior marking ('decal') and asks for its correct appearance ('correct appearance') and location ('where it should be placed'), which directly corresponds to the manual section listing exterior placards, their design, color, and installation locations.",
+    "difficulty_tier": "medium",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "20c9ebe4-f05a-4784-be7f-d2fec4a529e5"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-141",
+    "observation": "Engine was sputtering like a dog, barely turnin' over. Found the number three plug was totally toast, all black and wet with fuel.",
+    "ground_truth_chunk_id": "b6a79aeb-7306-4690-80bb-3e4e3a39d182",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Servicing",
+    "page_reference": "160",
+    "rationale": "The observation uses informal language ('throwaway items', 'swapped out') to describe the need to identify parts that are replaced rather than repaired or reused, directly mapping to the concept of 'disposable replacement parts'. The mention of 'WT9' further narrows it down to the specific aircraft type in the passage, and the request for an 'approved list' points to the table mentioned.",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ground_truth_chunk_ids": [
+      "b6a79aeb-7306-4690-80bb-3e4e3a39d182"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-142",
+    "observation": "Engine was coughin' and sputterin' somethin' fierce, felt like it was chokin' on somethin'. Pulled the main fuel strainer and it was packed solid with gritty brown sludge, smelled like pure ass. Swapped that thing out quick, she's runnin' smooth now.",
+    "ground_truth_chunk_id": "88fb472e-bd62-4075-8394-b796c10eebb9",
+    "ground_truth_fault_code": "Engine runs irregularly or misfires occasionally",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Servicing",
+    "page_reference": "163",
+    "rationale": "The observation describes specific findings (sediment in sample, dark strainer, potential tank gunk) that directly relate to the passage's emphasis on 'fuel drain sample', 'fuel filter element condition', and 'visual check of the tank inside' as indicators of 'fuel contamination'.",
+    "difficulty_tier": "hard",
+    "observation_type": "part_replacement",
+    "ambiguous_alternatives": [
+      "Insufficient fuel flow",
+      "No fuel flow to the engine fuel pump"
+    ],
+    "ground_truth_chunk_ids": [
+      "88fb472e-bd62-4075-8394-b796c10eebb9"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-143",
+    "observation": "Found a protective panel loose near the forward tow attachment point. The fasteners holding it in place look incorrect or are missing.",
+    "ground_truth_chunk_id": "c81841b0-bbef-41bb-97f0-3a753a0f87b5",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Miscellaneous",
+    "page_reference": "784",
+    "rationale": "The observation describes a loose 'protective panel' and issues with its 'fasteners' near a 'tow attachment point', directly aligning with the passage's subject of a 'protective plate and mounting hardware' related to 'towing equipment assembly' shown in an exploded diagram.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "c81841b0-bbef-41bb-97f0-3a753a0f87b5"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-144",
+    "observation": "Pilot reported the control stick feels a bit stiff. Noticed some increased resistance in the flap hinges, especially after the last pressure wash. Suspect these areas need fresh lubrication.",
+    "ground_truth_chunk_id": "39672589-8f78-48fb-b52a-1aea9ed651f8",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Servicing",
+    "page_reference": "180",
+    "rationale": "The observation describes stiffness in control surfaces (control stick, flap hinges) after a pressure wash, directly aligning with the manual's instruction to re-lubricate 'hinges of control surfaces and flaps' and other areas after water contact, to decrease frictional forces.",
+    "difficulty_tier": "easy",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "39672589-8f78-48fb-b52a-1aea9ed651f8"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-145",
+    "observation": "Did a ground run after the bird got a bath, and the airspeed gauge was totally whack. Pitot tube must be plugged up with something, speedo's acting crazy.",
+    "ground_truth_chunk_id": "864e9847-85d1-4fc3-aa42-a909813acf51",
+    "ground_truth_fault_code": "Low or sluggish airspeed indication. Normal altimeter and vertical speed indication",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Servicing",
+    "page_reference": "188",
+    "rationale": "The observation mentions general aircraft cleaning (bugs, painted surfaces), specific precautions regarding washing away lubrication from control linkages, and checking the pitot tube after cleaning. These elements directly correspond to distinct sections within the provided passage, making it a strong match without directly copying manual phrases.",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "ambiguous_alternatives": [
+      "Pointer fails to respond or indicates improperly",
+      "Incorrect indication or pointer oscillates"
+    ],
+    "ground_truth_chunk_ids": [
+      "864e9847-85d1-4fc3-aa42-a909813acf51"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-146",
+    "observation": "Pilot reported the main display is hazy and has smudges that won't come off with a dry cloth. Suspect the anti-glare coating is messed up from improper cleaning.",
+    "ground_truth_chunk_id": "b864f422-17fa-4969-87a7-1b5faae9e52e",
+    "ground_truth_fault_code": "Decrease of light transmission (milky appearance)",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Servicing",
+    "page_reference": "189",
+    "rationale": "The observation describes a problem with the avionics display (hazy, smudges, anti-glare coating) caused by improper cleaning, directly matching the 'Avionics care' section's warnings about display sensitivity and specific cleaning methods.",
+    "difficulty_tier": "easy",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "b864f422-17fa-4969-87a7-1b5faae9e52e"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-147",
+    "observation": "Engine's acting real twitchy, like it's got a short somewhere; heard some crackling and then it just sputtered out. Smells kinda funky, too, like burnt plastic near the plugs.",
+    "ground_truth_chunk_id": "cd2c9e3d-5927-476a-9bd1-4f70bb25390a",
+    "ground_truth_fault_code": "Engine runs irregularly or misfires occasionally",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Servicing",
+    "page_reference": "190",
+    "rationale": "The observation describes a dirty engine compartment requiring cleaning, which directly maps to the 'Engine cleaning' section of the manual. The mention of 'oil and gunk' aligns with the manual's guidance on cleaning 'residues of fuel, oil and other environment-contaminating agents'.",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "cd2c9e3d-5927-476a-9bd1-4f70bb25390a"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-148",
+    "observation": "Got a few loose fasteners during the pre-flight check. Need to find the standard procedure for properly tightening them down.",
+    "ground_truth_chunk_id": "54288fe3-9c6d-485e-abf1-c564f76a9cba",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Standard Practices - Airframe",
+    "page_reference": "195",
+    "rationale": "The observation mentions 'loose fasteners' and the need for 'standard procedure for properly tightening them,' which directly relates to general maintenance practices for torque and safetying of fasteners, as described in the 20-10 and 20-20 sections of the passage. The informal language and focus on common, non-system-specific tasks make this passage the best match.",
+    "difficulty_tier": "easy",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "54288fe3-9c6d-485e-abf1-c564f76a9cba"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-149",
+    "observation": "Trying to get this castellated nut on the main gear axle to line up for the safety pin. It feels like I'm either under-torquing or going way over the limit to get the holes to align.",
+    "ground_truth_chunk_id": "355d2f3e-8a74-471e-9389-e5359b40a21c",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Standard Practices - Airframe",
+    "page_reference": "197",
+    "rationale": "The observation describes a common issue with castellated nuts where the holes for the safety pin are difficult to align within the specified torque range, directly referencing the 'Nuts' section of the maintenance practices which discusses tightening, aligning holes, and using washers when the maximum torque is exceeded.",
+    "difficulty_tier": "medium",
+    "observation_type": "inspection_finding",
+    "ground_truth_chunk_ids": [
+      "355d2f3e-8a74-471e-9389-e5359b40a21c"
+    ]
+  },
+  {
+    "id": "EVAL-PROSE-150",
+    "observation": "Heard a real nasty clunking comin' from the engine bay during run-up, like somethin's rattlin' loose. Felt a weird shimmy too, checked a few panels and they're kinda jiggly. Gotta be a bolt backing out or somethin' ain't cinched down tight.",
+    "ground_truth_chunk_id": "59356558-2b14-48c6-9388-8454841800eb",
+    "ground_truth_fault_code": "NONE",
+    "manual_source": "AS-AMM-01-000",
+    "section_system": "Standard Practices - Airframe",
+    "page_reference": "198",
+    "rationale": "The technician is asking for clarification on a specific torque wrench procedure where the nut does not rotate when the target torque is reached. This directly maps to rule (c) in the passage, which states 'lf highest torque value is reached without rotating the nut, the nut must be backed off and re-torqued.'",
+    "difficulty_tier": "hard",
+    "observation_type": "symptom_report",
+    "ground_truth_chunk_ids": [
+      "59356558-2b14-48c6-9388-8454841800eb"
+    ]
+  }
+]

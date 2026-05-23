@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.local
+.DS_Store
+*.egg-info/
+dist/
+build/
+my_results/
+*.checkpoint.json
+
+# Internal evaluation outputs (not part of the benchmark dataset)
+results/
+analysis/
+verification/adjudication_log.md
+verification/*_results.json
+.idea/
