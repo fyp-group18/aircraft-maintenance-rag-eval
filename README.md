@@ -241,6 +241,15 @@ The source manuals are copyrighted and not included in this repository.
 
 MIT — see [LICENSE](LICENSE).
 
+MIT License applies to the original source code and original dataset
+content created by the authors.
+
+Third-party material:
+Certain dataset fields contain information derived from or reproduced
+from third-party aircraft maintenance documentation. Such material is
+not included in this license and remains subject to the rights and
+terms of the respective copyright holders.
+
 ## Acknowledgments
 
 - Lukens et al. (2025) — primary methodological precedent for RAG evaluation
